@@ -1,0 +1,81 @@
+{
+  "id": "n64_sm64_eeprom_slot",
+  "title": "Super Mario 64 (N64 EEPROM 56-byte Slot)",
+  "platform": "N64",
+  "mode": "hybrid",
+  "default_filename": "sm64_eeprom_slot.bin",
+  "has_checksum": true,
+  "description": "56-byte EEPROM save slot for Super Mario 64 (N64). Contains flags, star counts, coin count, and a checksum.",
+  "fields": [
+    {
+      "name": "cap_flags",
+      "label": "Cap Flags",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 15
+    },
+    {
+      "name": "has_basement_key",
+      "label": "Has Basement Key",
+      "type": "bool",
+      "default": false
+    },
+    {
+      "name": "bob_omb_stars",
+      "label": "Bob-omb Battlefield Stars",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "whomp_stars",
+      "label": "Whomp's Fortress Stars",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "jolly_roger_stars",
+      "label": "Jolly Roger Bay Stars",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "bob_omb_coins",
+      "label": "Bob-omb Battlefield Coins",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 255
+    }
+  ],
+  "presets": [
+    {
+      "name": "Vector 0",
+      "values": {
+        "cap_flags": 2,
+        "has_basement_key": false,
+        "bob_omb_stars": 3,
+        "whomp_stars": 5,
+        "jolly_roger_stars": 1,
+        "bob_omb_coins": 105
+      }
+    },
+    {
+      "name": "Vector 1",
+      "values": {
+        "cap_flags": 15,
+        "has_basement_key": true,
+        "bob_omb_stars": 7,
+        "whomp_stars": 7,
+        "jolly_roger_stars": 7,
+        "bob_omb_coins": 255
+      }
+    }
+  ]
+}

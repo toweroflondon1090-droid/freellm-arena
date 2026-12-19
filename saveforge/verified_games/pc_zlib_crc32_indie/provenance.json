@@ -1,0 +1,14 @@
+{
+  "challenge_id": "pc_zlib_crc32_indie",
+  "solved_by_model": "gpt-5.6-luna",
+  "verified_ts": 1797679799.2864623,
+  "checks": [
+    "default_generate_ok(77B)",
+    "default_checksum_ok",
+    "default_roundtrip_exact",
+    "presets_ok(2)",
+    "mutation_ok(4 fields)",
+    "corruption_rejected_ok",
+    "external_vectors_exact(2)"
+  ]
+}

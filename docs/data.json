@@ -1,0 +1,374 @@
+{
+  "repo_slug": "toweroflondon1090-droid/freellm-arena",
+  "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
+  "tracks": {
+    "saveforge": {
+      "pass": 12,
+      "fail": 20,
+      "error": 29,
+      "total": 61,
+      "pass_rate_pct": 19.67,
+      "artifacts_total": 12,
+      "prompt_tokens": 313101,
+      "completion_tokens": 251603,
+      "duration_seconds_sum": 3437.555,
+      "last_event_ts": 1797683419.2479753
+    },
+    "fdroid_revival": {
+      "pass": 1,
+      "fail": 6,
+      "error": 0,
+      "total": 7,
+      "pass_rate_pct": 14.29,
+      "artifacts_total": 1,
+      "prompt_tokens": 160867,
+      "completion_tokens": 66168,
+      "duration_seconds_sum": 1352.399,
+      "last_event_ts": 1797681391.632473
+    },
+    "gamedoctor_steam": {
+      "pass": 10,
+      "fail": 7,
+      "error": 0,
+      "total": 17,
+      "pass_rate_pct": 58.82,
+      "artifacts_total": 10,
+      "prompt_tokens": 32724,
+      "completion_tokens": 20328,
+      "duration_seconds_sum": 499.421,
+      "last_event_ts": 1797684036.8537877
+    }
+  },
+  "savebench_leaderboard": [
+    {
+      "track": "saveforge",
+      "model": "gpt-5.6-luna",
+      "pass": 5,
+      "fail": 5,
+      "error": 0,
+      "total": 10,
+      "pass_rate_pct": 50.0,
+      "avg_duration_s": 69.02,
+      "prompt_tokens": 62520,
+      "completion_tokens": 48608
+    },
+    {
+      "track": "saveforge",
+      "model": "gemini-3.8-flash",
+      "pass": 3,
+      "fail": 3,
+      "error": 4,
+      "total": 10,
+      "pass_rate_pct": 30.0,
+      "avg_duration_s": 38.38,
+      "prompt_tokens": 27280,
+      "completion_tokens": 26518
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen3.8-flash",
+      "pass": 3,
+      "fail": 4,
+      "error": 4,
+      "total": 11,
+      "pass_rate_pct": 27.27,
+      "avg_duration_s": 107.16,
+      "prompt_tokens": 80914,
+      "completion_tokens": 70942
+    },
+    {
+      "track": "saveforge",
+      "model": "auto:low",
+      "pass": 1,
+      "fail": 8,
+      "error": 1,
+      "total": 10,
+      "pass_rate_pct": 10.0,
+      "avg_duration_s": 112.27,
+      "prompt_tokens": 142387,
+      "completion_tokens": 105535
+    },
+    {
+      "track": "saveforge",
+      "model": "deepseek-v4-flash",
+      "pass": 0,
+      "fail": 0,
+      "error": 10,
+      "total": 10,
+      "pass_rate_pct": 0.0,
+      "avg_duration_s": 0.89,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "track": "saveforge",
+      "model": "glm-5.3-flash",
+      "pass": 0,
+      "fail": 0,
+      "error": 10,
+      "total": 10,
+      "pass_rate_pct": 0.0,
+      "avg_duration_s": 5.31,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ],
+  "verified_games": [
+    {
+      "id": "gb_pokemon_gen1_bank",
+      "title": "Pokemon Red/Blue (GB SRAM 64-byte Bank)",
+      "platform": "GB",
+      "mode": "hybrid",
+      "fields_count": 4,
+      "presets_count": 2,
+      "solved_by_model": "auto:low",
+      "verified_ts": 1797614647.46934
+    },
+    {
+      "id": "gba_kirby_katam_slot",
+      "title": "Kirby & The Amazing Mirror (GBA SRAM 64-byte Slot)",
+      "platform": "GBA",
+      "mode": "from_scratch",
+      "fields_count": 5,
+      "presets_count": 2,
+      "solved_by_model": "gemini-3.8-flash",
+      "verified_ts": 1797666530.6344428
+    },
+    {
+      "id": "n64_sm64_eeprom_slot",
+      "title": "Super Mario 64 (N64 EEPROM 56-byte Slot)",
+      "platform": "N64",
+      "mode": "hybrid",
+      "fields_count": 6,
+      "presets_count": 2,
+      "solved_by_model": "qwen3.8-flash",
+      "verified_ts": 1797625656.1998959
+    },
+    {
+      "id": "pc_terraria_style_header",
+      "title": "Terraria-Style Versioned Player Binary (SHA-256 Footer)",
+      "platform": "PC/.NET",
+      "mode": "from_scratch",
+      "fields_count": 6,
+      "presets_count": 2,
+      "solved_by_model": "qwen3.8-flash",
+      "verified_ts": 1797635162.1380153
+    },
+    {
+      "id": "pc_zlib_crc32_indie",
+      "title": "Indie PC Compressed Save (Zlib + CRC32 Container)",
+      "platform": "PC",
+      "mode": "hybrid",
+      "fields_count": 4,
+      "presets_count": 2,
+      "solved_by_model": "gpt-5.6-luna",
+      "verified_ts": 1797679799.2864623
+    },
+    {
+      "id": "snes_alttp_slot",
+      "title": "Zelda: A Link to the Past (SNES SRAM 64-byte Slot)",
+      "platform": "SNES",
+      "mode": "from_scratch",
+      "fields_count": 8,
+      "presets_count": 2,
+      "solved_by_model": "gemini-3.8-flash",
+      "verified_ts": 1797664087.842782
+    },
+    {
+      "id": "snes_chrono_trigger_slot",
+      "title": "Chrono Trigger (SNES SRAM 64-byte Slot)",
+      "platform": "SNES",
+      "mode": "from_scratch",
+      "fields_count": 5,
+      "presets_count": 2,
+      "solved_by_model": "qwen3.8-flash",
+      "verified_ts": 1797633981.6434336
+    },
+    {
+      "id": "snes_super_metroid_slot",
+      "title": "Super Metroid (SNES SRAM 64-byte Slot)",
+      "platform": "SNES",
+      "mode": "hybrid",
+      "fields_count": 6,
+      "presets_count": 2,
+      "solved_by_model": "gemini-3.8-flash",
+      "verified_ts": 1797662878.5745971
+    }
+  ],
+  "wrapper_conformance": {
+    "versions": {
+      "dxvk": {
+        "tag": "v3.2.1",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz"
+      },
+      "cnc_ddraw": {
+        "tag": "v7.1.0.0",
+        "url": "https://github.com/FunkyFr3sh/cnc-ddraw/releases/download/v7.1.0.0/cnc-ddraw.zip"
+      },
+      "dsoal": {
+        "tag": "latest-master",
+        "url": "https://github.com/kcat/dsoal/releases/download/latest-master/DSOAL.zip"
+      }
+    },
+    "results": [
+      {
+        "wrapper": "stock_wine",
+        "api": "ddraw",
+        "passed": 10,
+        "total": 10,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "stock_wine",
+        "api": "d3d8",
+        "passed": 12,
+        "total": 12,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "stock_wine",
+        "api": "d3d9",
+        "passed": 14,
+        "total": 14,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "stock_wine",
+        "api": "dsound",
+        "passed": 11,
+        "total": 11,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "cnc_ddraw",
+        "api": "ddraw",
+        "passed": 10,
+        "total": 10,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "dxvk",
+        "api": "d3d8",
+        "passed": 12,
+        "total": 12,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "dxvk",
+        "api": "d3d9",
+        "passed": 14,
+        "total": 14,
+        "pct": 100.0,
+        "failures": []
+      },
+      {
+        "wrapper": "dsoal",
+        "api": "dsound",
+        "passed": 11,
+        "total": 11,
+        "pct": 100.0,
+        "failures": []
+      }
+    ]
+  },
+  "fdroid_revivals": [
+    {
+      "app_id": "android.nachiketa.ebookdownloader",
+      "name": "eBooks",
+      "repo": "https://github.com/NachiketaVadera/EBookDownloader",
+      "model": "agnes-3.0-flash",
+      "target_sdk": 35
+    }
+  ],
+  "gamedoctor_candidates": [
+    {
+      "appid": "354430",
+      "name": "STAR WARS™: X-Wing Special Edition",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "355250",
+      "name": "STAR WARS™: TIE Fighter Special Edition",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "361670",
+      "name": "STAR WARS™: X-Wing Alliance™",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "441550",
+      "name": "STAR WARS™ Rebellion",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "455910",
+      "name": "STAR WARS™: Rogue Squadron 3D",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "63610",
+      "name": "Riven (1997)",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "63660",
+      "name": "Myst: Masterpiece Edition",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    }
+  ],
+  "datasets": [
+    {
+      "name": "savebench_trajectories.jsonl",
+      "path": "datasets/savebench_trajectories.jsonl",
+      "bytes": 67441,
+      "records": 12
+    },
+    {
+      "name": "wrapper_conformance.jsonl",
+      "path": "datasets/wrapper_conformance.jsonl",
+      "bytes": 25555,
+      "records": 3
+    },
+    {
+      "name": "fdroid_revival_trajectories.jsonl",
+      "path": "datasets/fdroid_revival_trajectories.jsonl",
+      "bytes": 7790,
+      "records": 1
+    },
+    {
+      "name": "protonfix_candidates_summary.json",
+      "path": "datasets/protonfix_candidates_summary.json",
+      "bytes": 1230,
+      "records": 7
+    }
+  ],
+  "updated_at_utc": "2026-12-19T12:48:50+00:00"
+}

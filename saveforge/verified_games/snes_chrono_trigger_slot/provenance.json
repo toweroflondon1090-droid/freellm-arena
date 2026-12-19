@@ -1,0 +1,14 @@
+{
+  "challenge_id": "snes_chrono_trigger_slot",
+  "solved_by_model": "qwen3.8-flash",
+  "verified_ts": 1797633981.6434336,
+  "checks": [
+    "default_generate_ok(64B)",
+    "default_checksum_ok",
+    "default_roundtrip_exact",
+    "presets_ok(2)",
+    "mutation_ok(5 fields)",
+    "corruption_rejected_ok",
+    "external_vectors_exact(2)"
+  ]
+}

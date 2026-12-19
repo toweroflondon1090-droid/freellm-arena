@@ -1,0 +1,21 @@
+{
+  "app_id": "android.nachiketa.ebookdownloader",
+  "name": "eBooks",
+  "repo": "https://github.com/NachiketaVadera/EBookDownloader",
+  "model": "agnes-3.0-flash",
+  "target_sdk": 35,
+  "apk_path": "./app/build/outputs/apk/debug/app-debug.apk",
+  "steps": [
+    {
+      "iter": 0,
+      "stage": "build",
+      "error": "ngleUsedDaemon.execute(RequestStopIfSingleUsedDaemon.java:35)\n\tat org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)\n\tat org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardClientInput.java:78)\n\tat org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardClientInput.java:75)\n\tat org.gradle.util.Swapper.swap(S"
+    },
+    {
+      "iter": 1,
+      "stage": "pass",
+      "target_sdk": 35,
+      "error": ""
+    }
+  ]
+}

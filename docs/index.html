@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeLLM Arena — Live Open Benchmark &amp; Artifact Catalog</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #243047;
+      --text: #e6edf7;
+      --muted: #8fa1bf;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 4px 0 0; font-size: 0.95rem; }
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px;
+      border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+      color: var(--text); text-decoration: none; font-size: 0.82rem; font-family: var(--mono);
+    }
+    .badge:hover { border-color: var(--accent); color: var(--accent); }
+    .kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px; margin-bottom: 28px;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .kpi .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi .val { font-size: 1.8rem; font-weight: 700; margin-top: 4px; font-family: var(--mono); color: var(--accent); }
+    .kpi .hint { color: var(--muted); font-size: 0.78rem; margin-top: 2px; }
+    section {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 22px; overflow-x: auto;
+    }
+    h2 { margin: 0 0 12px; font-size: 1.15rem; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    h2 span { font-size: 0.8rem; font-weight: 400; color: var(--muted); font-family: var(--mono); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr:last-child td { border-bottom: none; }
+    code, .mono { font-family: var(--mono); font-size: 0.84rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.76rem;
+      font-family: var(--mono); border: 1px solid var(--border);
+    }
+    .ok { color: var(--green); border-color: rgba(52,211,153,0.4); background: rgba(52,211,153,0.08); }
+    .warn { color: var(--amber); border-color: rgba(251,191,36,0.4); background: rgba(251,191,36,0.08); }
+    .bad { color: var(--red); border-color: rgba(248,113,113,0.4); background: rgba(248,113,113,0.08); }
+    .bar-bg { width: 90px; height: 8px; background: #1e293b; border-radius: 999px; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 6px; }
+    .bar-fill { height: 100%; background: var(--green); }
+    footer { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>FreeLLM Arena</h1>
+        <p class="sub">Autonomously generated &amp; oracle-verified SaveForge codecs, Kaitai structs, F-Droid revivals, and Win32 wrapper conformance results.</p>
+      </div>
+      <div class="badges">
+        <a class="badge" id="repo-link" href="#">GitHub Repo</a>
+        <a class="badge" href="./data.json">data.json</a>
+        <span class="badge" id="updated-at">Loading...</span>
+      </div>
+    </header>
+
+    <div class="kpis" id="kpis"></div>
+
+    <section>
+      <h2>SaveBench Model Leaderboard <span>oracle: harness_roundtrip</span></h2>
+      <table id="lb-table"><thead><tr>
+        <th>Model</th><th>Pass Rate</th><th>Pass / Fail / Err</th><th>Avg Latency</th><th>Tokens</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
+      <h2>Verified SaveForge Formats &amp; Kaitai Structs <span id="sf-count"></span></h2>
+      <table id="sf-table"><thead><tr>
+        <th>Game ID / Title</th><th>Platform</th><th>Mode</th><th>Fields / Presets</th><th>Solved By</th><th>Artifacts</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
+      <h2>Win32 Wrapper Conformance Matrix <span id="wt-versions"></span></h2>
+      <table id="wt-table"><thead><tr>
+        <th>Wrapper</th><th>API</th><th>Passed / Total</th><th>Score</th><th>Failures</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
+      <h2>F-Droid Legacy App Revivals <span>oracle: Gradle 8 / SDK 35 / aapt2</span></h2>
+      <table id="fd-table"><thead><tr>
+        <th>App</th><th>Upstream Repo</th><th>Model</th><th>Target SDK</th><th>Patch</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
+      <h2>GameDoctor Steam Candidates <span>static analysis only — test before upstream PR</span></h2>
+      <table id="gd-table"><thead><tr>
+        <th>AppID</th><th>Game</th><th>Rating</th><th>Confidence</th><th>Wrapper</th><th>Notes</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
+      <h2>Public JSONL / JSON Datasets <span>MIT License</span></h2>
+      <table id="ds-table"><thead><tr>
+        <th>Dataset</th><th>Records</th><th>Size</th><th>Download</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <footer>
+      Strictly sanitized public snapshot — no host logs, credentials, SteamIDs, or LAN details are published.
+    </footer>
+  </div>
+
+  <script>
+    const fmtNum = n => (Number(n) || 0).toLocaleString('en-US');
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmtBytes = b => b < 1024 ? b + ' B' : (b < 1048576 ? (b/1024).toFixed(1) + ' KB' : (b/1048576).toFixed(2) + ' MB');
+
+    fetch('./data.json', { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        const ghBase = `https://github.com/${data.repo_slug}`;
+        document.getElementById('repo-link').href = ghBase;
+        document.getElementById('updated-at').textContent = 'Updated: ' + (data.updated_at_utc || 'n/a').replace('T', ' ').slice(0, 19) + ' UTC';
+
+        const tracks = data.tracks || {};
+        const totalRuns = Object.values(tracks).reduce((a, t) => a + (t.total || 0), 0);
+        const totalTokens = Object.values(tracks).reduce((a, t) => a + (t.prompt_tokens || 0) + (t.completion_tokens || 0), 0);
+        const wtResults = (data.wrapper_conformance && data.wrapper_conformance.results) || [];
+        const wtPass = wtResults.filter(r => r.total > 0 && r.pct === 100).length;
+
+        document.getElementById('kpis').innerHTML = [
+          ['Verified SaveForge Games', (data.verified_games || []).length, 'schema + codec + .ksy'],
+          ['Public Track Runs', fmtNum(totalRuns), 'SaveBench + F-Droid + GameDoctor'],
+          ['Free Tokens Converted', fmtNum(totalTokens), 'prompt + completion'],
+          ['Wrapper Conformance', `${wtPass}/${wtResults.length}`, 'suites at 100% pass'],
+          ['F-Droid Revivals', (data.fdroid_revivals || []).length, 'JDK 17 / targetSdk 35'],
+        ].map(([l, v, h]) => `<div class="kpi"><div class="label">${esc(l)}</div><div class="val">${esc(v)}</div><div class="hint">${esc(h)}</div></div>`).join('');
+
+        document.querySelector('#lb-table tbody').innerHTML = (data.savebench_leaderboard || []).map(r => {
+          const pct = Number(r.pass_rate_pct || 0);
+          const tok = (r.prompt_tokens || 0) + (r.completion_tokens || 0);
+          return `<tr>
+            <td class="mono">${esc(r.model)}</td>
+            <td><span class="bar-bg"><span class="bar-fill" style="width:${Math.min(100,pct)}%"></span></span><span class="mono">${pct.toFixed(1)}%</span></td>
+            <td class="mono">${r.pass} / ${r.fail} / ${r.error}</td>
+            <td class="mono">${Number(r.avg_duration_s || 0).toFixed(1)}s</td>
+            <td class="mono">${fmtNum(tok)}</td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="5">No runs yet.</td></tr>';
+
+        const games = data.verified_games || [];
+        document.getElementById('sf-count').textContent = `${games.length} verified formats`;
+        document.querySelector('#sf-table tbody').innerHTML = games.map(g => {
+          const base = `${ghBase}/blob/main/saveforge/verified_games/${encodeURIComponent(g.id)}`;
+          return `<tr>
+            <td><div class="mono">${esc(g.id)}</div><div style="color:var(--muted);font-size:0.82rem">${esc(g.title)}</div></td>
+            <td><span class="pill">${esc(g.platform)}</span></td>
+            <td class="mono">${esc(g.mode)}</td>
+            <td class="mono">${g.fields_count} / ${g.presets_count}</td>
+            <td class="mono">${esc(g.solved_by_model)}</td>
+            <td class="mono">
+              <a href="${base}/schema.json" target="_blank">schema.json</a> ·
+              <a href="${base}/codec.py" target="_blank">codec.py</a> ·
+              <a href="${base}/format.ksy" target="_blank">format.ksy</a>
+            </td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="6">No verified games yet.</td></tr>';
+
+        const vers = (data.wrapper_conformance && data.wrapper_conformance.versions) || {};
+        document.getElementById('wt-versions').textContent = Object.entries(vers).map(([k, v]) => `${k}: ${v.tag || v}`).join(' | ');
+        document.querySelector('#wt-table tbody').innerHTML = wtResults.map(r => {
+          const cls = r.pct === 100 ? 'ok' : (r.pct >= 80 ? 'warn' : 'bad');
+          return `<tr>
+            <td class="mono">${esc(r.wrapper)}</td>
+            <td class="mono">${esc(r.api)}</td>
+            <td class="mono">${r.passed} / ${r.total}</td>
+            <td><span class="pill ${cls}">${Number(r.pct).toFixed(1)}%</span></td>
+            <td class="mono" style="color:var(--muted)">${esc((r.failures || []).join('; ') || 'none')}</td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="5">No conformance data yet.</td></tr>';
+
+        document.querySelector('#fd-table tbody').innerHTML = (data.fdroid_revivals || []).map(f => {
+          const patchUrl = `${ghBase}/blob/main/fdroid_revivals/${encodeURIComponent(f.app_id)}/revival.patch`;
+          return `<tr>
+            <td><div>${esc(f.name)}</div><div class="mono" style="color:var(--muted);font-size:0.8rem">${esc(f.app_id)}</div></td>
+            <td><a href="${esc(f.repo)}" target="_blank">${esc(f.repo)}</a></td>
+            <td class="mono">${esc(f.model)}</td>
+            <td><span class="pill ok">API ${esc(f.target_sdk)}</span></td>
+            <td class="mono"><a href="${patchUrl}" target="_blank">revival.patch</a></td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="5">No revivals yet.</td></tr>';
+
+        document.querySelector('#gd-table tbody').innerHTML = (data.gamedoctor_candidates || []).map(c => `<tr>
+          <td class="mono">${esc(c.appid)}</td>
+          <td>${esc(c.name)}</td>
+          <td><span class="pill">${esc(c.rating)}</span></td>
+          <td class="mono">${esc(c.confidence)}</td>
+          <td class="mono">${esc(c.recommended_wrapper || '-')}</td>
+          <td style="color:var(--muted);font-size:0.83rem">${esc(c.notes || '')}</td>
+        </tr>`).join('') || '<tr><td colspan="6">No candidates yet.</td></tr>';
+
+        document.querySelector('#ds-table tbody').innerHTML = (data.datasets || []).map(d => `<tr>
+          <td class="mono">${esc(d.name)}</td>
+          <td class="mono">${fmtNum(d.records)}</td>
+          <td class="mono">${fmtBytes(d.bytes)}</td>
+          <td class="mono"><a href="${ghBase}/blob/main/${esc(d.path)}" target="_blank">${esc(d.path)}</a></td>
+        </tr>`).join('') || '<tr><td colspan="4">No datasets yet.</td></tr>';
+      })
+      .catch(err => {
+        document.getElementById('updated-at').textContent = 'Error loading data.json';
+        console.error(err);
+      });
+  </script>
+</body>
+</html>

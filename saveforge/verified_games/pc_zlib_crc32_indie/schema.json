@@ -1,0 +1,55 @@
+{
+  "id": "pc_zlib_crc32_indie",
+  "title": "Indie PC Compressed Save (Zlib + CRC32 Container)",
+  "platform": "PC",
+  "mode": "hybrid",
+  "default_filename": "save.dat",
+  "has_checksum": true,
+  "description": "Variable-length little-endian binary container with zlib-compressed JSON payload and CRC32 checksum",
+  "fields": [
+    {
+      "name": "slot_name",
+      "label": "Slot Name",
+      "type": "str",
+      "default": "main"
+    },
+    {
+      "name": "level",
+      "label": "Level",
+      "type": "int",
+      "default": 1
+    },
+    {
+      "name": "gold",
+      "label": "Gold",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "hardcore",
+      "label": "Hardcore Mode",
+      "type": "bool",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "default",
+      "values": {
+        "slot_name": "main",
+        "level": 1,
+        "gold": 0,
+        "hardcore": false
+      }
+    },
+    {
+      "name": "gamer",
+      "values": {
+        "slot_name": "player1",
+        "level": 50,
+        "gold": 10000,
+        "hardcore": true
+      }
+    }
+  ]
+}

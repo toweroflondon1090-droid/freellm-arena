@@ -1,0 +1,58 @@
+[
+  {
+    "appid": "354430",
+    "name": "STAR WARS™: X-Wing Special Edition",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "355250",
+    "name": "STAR WARS™: TIE Fighter Special Edition",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "361670",
+    "name": "STAR WARS™: X-Wing Alliance™",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "441550",
+    "name": "STAR WARS™ Rebellion",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "455910",
+    "name": "STAR WARS™: Rogue Squadron 3D",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "63610",
+    "name": "Riven (1997)",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "63660",
+    "name": "Myst: Masterpiece Edition",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  }
+]

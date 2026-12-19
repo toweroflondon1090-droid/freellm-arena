@@ -1,0 +1,153 @@
+{
+  "id": "snes_chrono_trigger_slot",
+  "title": "Chrono Trigger (SNES SRAM 64-byte Slot)",
+  "platform": "SNES",
+  "mode": "from_scratch",
+  "default_filename": "sram_slot.bin",
+  "has_checksum": true,
+  "description": "64-byte SRAM slot for Chrono Trigger save data on SNES",
+  "fields": [
+    {
+      "name": "lead_char",
+      "label": "Lead Character",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "Lucca"
+        },
+        {
+          "value": 1,
+          "label": "Marle"
+        },
+        {
+          "value": 2,
+          "label": "Frog"
+        },
+        {
+          "value": 3,
+          "label": "Robo"
+        },
+        {
+          "value": 4,
+          "label": "Cyan"
+        },
+        {
+          "value": 5,
+          "label": "Fate"
+        },
+        {
+          "value": 6,
+          "label": "Athena"
+        }
+      ]
+    },
+    {
+      "name": "party2",
+      "label": "Party Member 2",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "Lucca"
+        },
+        {
+          "value": 1,
+          "label": "Marle"
+        },
+        {
+          "value": 2,
+          "label": "Frog"
+        },
+        {
+          "value": 3,
+          "label": "Robo"
+        },
+        {
+          "value": 4,
+          "label": "Cyan"
+        },
+        {
+          "value": 5,
+          "label": "Fate"
+        },
+        {
+          "value": 6,
+          "label": "Athena"
+        }
+      ]
+    },
+    {
+      "name": "party3",
+      "label": "Party Member 3",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "Lucca"
+        },
+        {
+          "value": 1,
+          "label": "Marle"
+        },
+        {
+          "value": 2,
+          "label": "Frog"
+        },
+        {
+          "value": 3,
+          "label": "Robo"
+        },
+        {
+          "value": 4,
+          "label": "Cyan"
+        },
+        {
+          "value": 5,
+          "label": "Fate"
+        },
+        {
+          "value": 6,
+          "label": "Athena"
+        }
+      ]
+    },
+    {
+      "name": "gold",
+      "label": "Gold Pieces",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "chapter",
+      "label": "Chapter",
+      "type": "int",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "New Game",
+      "values": {
+        "lead_char": 0,
+        "party2": 1,
+        "party3": 2,
+        "gold": 0,
+        "chapter": 0
+      }
+    },
+    {
+      "name": "Mid Game",
+      "values": {
+        "lead_char": 1,
+        "party2": 4,
+        "party3": 3,
+        "gold": 123456,
+        "chapter": 15
+      }
+    }
+  ]
+}

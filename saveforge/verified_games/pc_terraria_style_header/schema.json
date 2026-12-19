@@ -1,0 +1,89 @@
+{
+  "id": "pc_terraria_style_header",
+  "title": "Terraria-Style Versioned Player Binary (SHA-256 Footer)",
+  "platform": "PC/.NET",
+  "mode": "from_scratch",
+  "default_filename": "player.dat",
+  "has_checksum": true,
+  "description": "Variable-length little-endian binary player file with version, name, stats, and SHA-256 footer checksum",
+  "fields": [
+    {
+      "name": "version",
+      "label": "Version",
+      "type": "int",
+      "default": 248
+    },
+    {
+      "name": "player_name",
+      "label": "Player Name",
+      "type": "str",
+      "default": "Guest"
+    },
+    {
+      "name": "difficulty",
+      "label": "Difficulty",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "Peaceful"
+        },
+        {
+          "value": 1,
+          "label": "Easy"
+        },
+        {
+          "value": 2,
+          "label": "Medium"
+        },
+        {
+          "value": 3,
+          "label": "Hard"
+        }
+      ]
+    },
+    {
+      "name": "hp",
+      "label": "HP",
+      "type": "int",
+      "default": 100
+    },
+    {
+      "name": "max_hp",
+      "label": "Max HP",
+      "type": "int",
+      "default": 100
+    },
+    {
+      "name": "coins",
+      "label": "Coins",
+      "type": "int",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "GUIDE",
+      "values": {
+        "version": 248,
+        "player_name": "Guide",
+        "difficulty": 0,
+        "hp": 100,
+        "max_hp": 100,
+        "coins": 0
+      }
+    },
+    {
+      "name": "MASTER_RUNE",
+      "values": {
+        "version": 248,
+        "player_name": "MasterRune",
+        "difficulty": 2,
+        "hp": 300,
+        "max_hp": 300,
+        "coins": 5000
+      }
+    }
+  ]
+}

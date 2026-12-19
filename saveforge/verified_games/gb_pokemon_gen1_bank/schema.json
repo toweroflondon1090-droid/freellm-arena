@@ -1,0 +1,55 @@
+{
+  "id": "gb_pokemon_gen1_bank",
+  "title": "Pokemon Red/Blue (GB SRAM 64-byte Bank)",
+  "platform": "GB",
+  "mode": "hybrid",
+  "default_filename": "sram_bank_0",
+  "has_checksum": true,
+  "description": "A 64-byte block representing a subset of Pokemon Gen 1 save data.",
+  "fields": [
+    {
+      "name": "player_name",
+      "label": "Player Name",
+      "type": "str",
+      "default": ""
+    },
+    {
+      "name": "badges",
+      "label": "Badges Bitmask",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "money",
+      "label": "Money",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "pokedex_mask",
+      "label": "Pokedex Mask",
+      "type": "int",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Vector 0",
+      "values": {
+        "player_name": "RED  ",
+        "badges": 7,
+        "money": 12345,
+        "pokedex_mask": 292
+      }
+    },
+    {
+      "name": "Vector 1",
+      "values": {
+        "player_name": "ASH   ",
+        "badges": 255,
+        "money": 999999,
+        "pokedex_mask": 3071533416
+      }
+    }
+  ]
+}

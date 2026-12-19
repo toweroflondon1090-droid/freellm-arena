@@ -1,0 +1,141 @@
+{
+  "id": "snes_alttp_slot",
+  "title": "Zelda: A Link to the Past (SNES SRAM 64-byte Slot)",
+  "platform": "SNES",
+  "mode": "from_scratch",
+  "default_filename": "alttp_slot.bin",
+  "has_checksum": true,
+  "description": "64-byte little-endian save slot for Zelda: A Link to the Past on SNES.",
+  "fields": [
+    {
+      "name": "rupees",
+      "label": "Rupees",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "max_hp",
+      "label": "Max HP",
+      "type": "int",
+      "default": 24
+    },
+    {
+      "name": "cur_hp",
+      "label": "Current HP",
+      "type": "int",
+      "default": 24
+    },
+    {
+      "name": "sword",
+      "label": "Sword",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "None"
+        },
+        {
+          "value": 1,
+          "label": "Wooden"
+        },
+        {
+          "value": 2,
+          "label": "Master"
+        },
+        {
+          "value": 3,
+          "label": "Silver"
+        },
+        {
+          "value": 4,
+          "label": "Golden"
+        }
+      ]
+    },
+    {
+      "name": "shield",
+      "label": "Shield",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "None"
+        },
+        {
+          "value": 1,
+          "label": "Hylian"
+        },
+        {
+          "value": 2,
+          "label": "Mirror"
+        },
+        {
+          "value": 3,
+          "label": "Master"
+        }
+      ]
+    },
+    {
+      "name": "armor",
+      "label": "Armor",
+      "type": "enum",
+      "default": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": "None"
+        },
+        {
+          "value": 1,
+          "label": "Blue"
+        },
+        {
+          "value": 2,
+          "label": "Red"
+        }
+      ]
+    },
+    {
+      "name": "pendants_mask",
+      "label": "Pendants Mask",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "crystals_mask",
+      "label": "Crystals Mask",
+      "type": "int",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Preset 0",
+      "values": {
+        "rupees": 120,
+        "max_hp": 48,
+        "cur_hp": 1,
+        "sword": 1,
+        "shield": 0,
+        "armor": 3,
+        "pendants_mask": 0,
+        "crystals_mask": 0
+      }
+    },
+    {
+      "name": "Preset 1",
+      "values": {
+        "rupees": 999,
+        "max_hp": 160,
+        "cur_hp": 160,
+        "sword": 4,
+        "shield": 3,
+        "armor": 2,
+        "pendants_mask": 7,
+        "crystals_mask": 127
+      }
+    }
+  ]
+}

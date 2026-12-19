@@ -1,0 +1,71 @@
+{
+  "id": "snes_super_metroid_slot",
+  "title": "Super Metroid (SNES SRAM 64-byte Slot)",
+  "platform": "SNES",
+  "mode": "hybrid",
+  "default_filename": "super_metroid_slot.bin",
+  "has_checksum": true,
+  "description": "64-byte little-endian binary slot for Super Metroid on SNES.",
+  "fields": [
+    {
+      "name": "energy",
+      "label": "Energy",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "max_energy",
+      "label": "Max Energy",
+      "type": "int",
+      "default": 99
+    },
+    {
+      "name": "missiles",
+      "label": "Missiles",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "super_missiles",
+      "label": "Super Missiles",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "power_bombs",
+      "label": "Power Bombs",
+      "type": "int",
+      "default": 0
+    },
+    {
+      "name": "items_mask",
+      "label": "Items Mask",
+      "type": "int",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Preset 0",
+      "values": {
+        "energy": 99,
+        "max_energy": 99,
+        "missiles": 15,
+        "super_missiles": 0,
+        "power_bombs": 0,
+        "items_mask": 1
+      }
+    },
+    {
+      "name": "Preset 1",
+      "values": {
+        "energy": 1315,
+        "max_energy": 1515,
+        "missiles": 230,
+        "super_missiles": 50,
+        "power_bombs": 50,
+        "items_mask": 1227
+      }
+    }
+  ]
+}

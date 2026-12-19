@@ -1,0 +1,14 @@
+{
+  "challenge_id": "n64_sm64_eeprom_slot",
+  "solved_by_model": "qwen3.8-flash",
+  "verified_ts": 1797625656.1998959,
+  "checks": [
+    "default_generate_ok(56B)",
+    "default_checksum_ok",
+    "default_roundtrip_exact",
+    "presets_ok(2)",
+    "mutation_ok(6 fields)",
+    "corruption_rejected_ok",
+    "external_vectors_exact(2)"
+  ]
+}

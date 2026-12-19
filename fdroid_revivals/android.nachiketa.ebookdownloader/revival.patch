@@ -1,0 +1,194 @@
+diff --git a/app/build.gradle b/app/build.gradle
+index 67179d5..63f3adf 100644
+--- a/app/build.gradle
++++ b/app/build.gradle
+@@ -1,12 +1,15 @@
+-apply plugin: 'com.android.application'
++plugins {
++    id 'com.android.application'
++}
+ 
+ android {
+-    compileSdkVersion 29
++    namespace 'android.nachiketa.ebookdownloader'
++    compileSdk 35
+ 
+     defaultConfig {
+         applicationId "android.nachiketa.ebookdownloader"
+-        minSdkVersion 24
+-        targetSdkVersion 29
++        minSdk 24
++        targetSdk 35
+         versionCode 5
+         versionName "0.5a"
+ 
+@@ -16,17 +19,17 @@ android {
+     buildTypes {
+         release {
+             minifyEnabled false
+-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
++            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+         }
+     }
+ 
+     compileOptions {
+         encoding = 'UTF-8'
+-        sourceCompatibility JavaVersion.VERSION_1_8
+-        targetCompatibility JavaVersion.VERSION_1_8
++        sourceCompatibility JavaVersion.VERSION_17
++        targetCompatibility JavaVersion.VERSION_17
+     }
+ 
+-    lintOptions {
++    lint {
+         disable 'GoogleAppIndexingWarning'
+     }
+ 
+@@ -37,30 +40,24 @@ android {
+ 
+ dependencies {
+     // https://developer.android.com/jetpack/androidx/releases/appcompat
+-    implementation 'androidx.appcompat:appcompat:1.2.0'
+-    implementation 'androidx.constraintlayout:constraintlayout:2.0.1'
++    implementation 'androidx.appcompat:appcompat:1.7.0'
++    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+ 
+     // https://github.com/jhy/jsoup/blob/master/CHANGES
+-    implementation 'org.jsoup:jsoup:1.11.3'
++    implementation 'org.jsoup:jsoup:1.18.1'
+ 
+     // https://github.com/Shashank02051997/FancyToast-Android/releases
+     implementation 'com.github.Shashank02051997:FancyToast-Android:0.1.6'
+ 
+-    // https://github.com/NachiketaVadera/PenAndPaper/releases
+-    //implementation 'com.github.NachiketaVadera:PenAndPaper:v0.1.1'
+-
+     // https://github.com/nhachicha/SnappyDB/blob/master/CHANGELOG.md
+     implementation 'com.snappydb:snappydb-lib:0.5.2'
+ 
+-    // https://github.com/EsotericSoftware/kryo/releases
+-    //implementation 'com.esotericsoftware:kryo:5.0.0-RC4'
+-
+     // https://mvnrepository.com/artifact/com.github.f0ris.sweetalert/library
+     implementation 'com.github.f0ris.sweetalert:library:1.6.2'
+ 
+     // https://material.io
+-    implementation 'com.google.android.material:material:1.2.1'
++    implementation 'com.google.android.material:material:1.12.0'
+ 
+-    testImplementation 'junit:junit:4.12'
+-    androidTestImplementation 'androidx.test.ext:junit:1.1.2'
++    testImplementation 'junit:junit:4.13.2'
++    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+ }
+diff --git a/app/src/main/AndroidManifest.xml b/app/src/main/AndroidManifest.xml
+index 9cef1f0..1cb5f9c 100644
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -1,7 +1,6 @@
+ <?xml version="1.0" encoding="utf-8"?>
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+-    xmlns:tools="http://schemas.android.com/tools"
+-    package="android.nachiketa.ebookdownloader">
++    xmlns:tools="http://schemas.android.com/tools">
+ 
+     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+@@ -17,13 +16,16 @@
+         android:roundIcon="@mipmap/ic_launcher_round"
+         android:supportsRtl="true"
+         android:theme="@style/AppTheme"
++        android:enableOnBackInvokedCallback="true"
+         tools:ignore="AllowBackup"
+         tools:replace="android:icon">
+         <activity
+             android:name=".Recommendations"
++            android:exported="false"
+             android:theme="@style/Custom.Light.NoActionBar.FullScreen" />
+         <activity
+             android:name=".SplashScreen"
++            android:exported="true"
+             android:theme="@style/Custom.Light.NoActionBar.FullScreen">
+             <intent-filter>
+                 <action android:name="android.intent.action.MAIN" />
+@@ -33,13 +35,16 @@
+         </activity>
+         <activity
+             android:name=".MainActivity"
++            android:exported="false"
+             android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+             android:windowSoftInputMode="adjustResize" />
+         <activity
+             android:name=".DownloadActivity"
++            android:exported="false"
+             android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar" />
+         <activity
+             android:name=".History"
++            android:exported="false"
+             android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar" />
+     </application>
+ 
+diff --git a/build.gradle b/build.gradle
+index e52899f..64080dc 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -1,23 +1,23 @@
+ buildscript {
+     repositories {
+         google()
+-        jcenter()
++        mavenCentral()
+         maven { url "https://jitpack.io" }
+     }
+ 
+     dependencies {
+-        classpath 'com.android.tools.build:gradle:4.0.1'
++        classpath 'com.android.tools.build:gradle:8.5.2'
+     }
+ }
+ 
+ allprojects {
+     repositories {
+         google()
+-        jcenter()
++        mavenCentral()
+         maven { url "https://jitpack.io" }
+     }
+ }
+ 
+-task clean(type: Delete) {
+-    delete rootProject.buildDir
++tasks.withType(JavaCompile) {
++    options.encoding = 'UTF-8'
+ }
+diff --git a/gradle.properties b/gradle.properties
+index 8de5058..5f43260 100644
+--- a/gradle.properties
++++ b/gradle.properties
+@@ -8,8 +8,6 @@
+ # The setting is particularly useful for tweaking memory settings.
+ android.enableJetifier=true
+ android.useAndroidX=true
+-org.gradle.jvmargs=-Xmx1536m
+-# When configured, Gradle will run in incubating parallel mode.
+-# This option should only be used with decoupled projects. More details, visit
+-# http://www.gradle.org/docs/current/userguide/multi_project_builds.html#sec:decoupled_projects
+-# org.gradle.parallel=true
++org.gradle.jvmargs=-Xmx2048m
++org.gradle.parallel=true
++org.gradle.caching=true
+diff --git a/gradle/wrapper/gradle-wrapper.properties b/gradle/wrapper/gradle-wrapper.properties
+index c667c1b..1e2fbf0 100644
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -1,6 +1,5 @@
+-#Mon Sep 21 18:03:23 IST 2020
+ distributionBase=GRADLE_USER_HOME
+ distributionPath=wrapper/dists
++distributionUrl=https\://services.gradle.org/distributions/gradle-8.10.2-bin.zip
+ zipStoreBase=GRADLE_USER_HOME
+ zipStorePath=wrapper/dists
+-distributionUrl=https\://services.gradle.org/distributions/gradle-6.1.1-all.zip
+diff --git a/gradlew b/gradlew
+old mode 100644
+new mode 100755
