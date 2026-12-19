@@ -1,0 +1,14 @@
+{
+  "challenge_id": "ps3_apollo_rolling_hash",
+  "solved_by_model": "auto:low",
+  "verified_ts": 1797693076.9344277,
+  "checks": [
+    "default_generate_ok(64B)",
+    "default_checksum_ok",
+    "default_roundtrip_exact",
+    "presets_ok(2)",
+    "mutation_ok(4 fields)",
+    "corruption_rejected_ok",
+    "external_vectors_exact(2)"
+  ]
+}

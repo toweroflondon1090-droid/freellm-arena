@@ -1,0 +1,55 @@
+{
+  "id": "ps3_apollo_rolling_hash",
+  "title": "PS3 Apollo-Style Custom Rolling Hash Save",
+  "platform": "PS3",
+  "mode": "from_scratch",
+  "default_filename": "apollo.save",
+  "has_checksum": true,
+  "description": "64-byte PS3 save with custom rolling checksum over bytes 0..59.",
+  "fields": [
+    {
+      "name": "hero_name",
+      "label": "Hero Name",
+      "type": "str",
+      "default": "Ratos"
+    },
+    {
+      "name": "xp",
+      "label": "Experience",
+      "type": "int",
+      "default": 9999999
+    },
+    {
+      "name": "chapter",
+      "label": "Chapter",
+      "type": "int",
+      "default": 2
+    },
+    {
+      "name": "ng_plus",
+      "label": "New Game Plus",
+      "type": "bool",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Vector 0",
+      "values": {
+        "hero_name": "Ratos",
+        "xp": 9999999,
+        "chapter": 2,
+        "ng_plus": false
+      }
+    },
+    {
+      "name": "Vector 1",
+      "values": {
+        "hero_name": "Valkyrie",
+        "xp": 99999,
+        "chapter": 18,
+        "ng_plus": true
+      }
+    }
+  ]
+}
