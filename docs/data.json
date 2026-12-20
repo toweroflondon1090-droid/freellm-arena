@@ -3,40 +3,40 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 18,
-      "fail": 31,
-      "error": 30,
-      "total": 79,
-      "pass_rate_pct": 22.78,
-      "artifacts_total": 18,
-      "prompt_tokens": 440092,
-      "completion_tokens": 312693,
-      "duration_seconds_sum": 3899.884,
-      "last_event_ts": 1797705133.2277362
+      "pass": 21,
+      "fail": 37,
+      "error": 39,
+      "total": 97,
+      "pass_rate_pct": 21.65,
+      "artifacts_total": 21,
+      "prompt_tokens": 502129,
+      "completion_tokens": 356287,
+      "duration_seconds_sum": 4848.65,
+      "last_event_ts": 1797726926.9738238
     },
     "fdroid_revival": {
-      "pass": 1,
+      "pass": 2,
       "fail": 6,
-      "error": 2,
-      "total": 9,
-      "pass_rate_pct": 11.11,
+      "error": 3,
+      "total": 11,
+      "pass_rate_pct": 18.18,
       "artifacts_total": 1,
-      "prompt_tokens": 160867,
-      "completion_tokens": 66168,
-      "duration_seconds_sum": 1555.621,
-      "last_event_ts": 1797703105.8132355
+      "prompt_tokens": 170686,
+      "completion_tokens": 67497,
+      "duration_seconds_sum": 1982.843,
+      "last_event_ts": 1797724594.6322641
     },
     "gamedoctor_steam": {
-      "pass": 11,
+      "pass": 12,
       "fail": 8,
-      "error": 1,
-      "total": 20,
-      "pass_rate_pct": 55.0,
-      "artifacts_total": 11,
-      "prompt_tokens": 42113,
-      "completion_tokens": 21888,
-      "duration_seconds_sum": 685.612,
-      "last_event_ts": 1797703638.636465
+      "error": 3,
+      "total": 23,
+      "pass_rate_pct": 52.17,
+      "artifacts_total": 12,
+      "prompt_tokens": 46806,
+      "completion_tokens": 22178,
+      "duration_seconds_sum": 991.52,
+      "last_event_ts": 1797725092.2637603
     }
   },
   "savebench_leaderboard": [
@@ -55,38 +55,38 @@
     {
       "track": "saveforge",
       "model": "gpt-5.6-luna",
-      "pass": 5,
-      "fail": 5,
-      "error": 0,
-      "total": 10,
-      "pass_rate_pct": 50.0,
-      "avg_duration_s": 69.02,
-      "prompt_tokens": 62520,
-      "completion_tokens": 48608
+      "pass": 6,
+      "fail": 9,
+      "error": 1,
+      "total": 16,
+      "pass_rate_pct": 37.5,
+      "avg_duration_s": 80.74,
+      "prompt_tokens": 111312,
+      "completion_tokens": 82966
     },
     {
       "track": "saveforge",
       "model": "gemini-3.8-flash",
-      "pass": 3,
+      "pass": 5,
       "fail": 3,
-      "error": 4,
-      "total": 10,
-      "pass_rate_pct": 30.0,
-      "avg_duration_s": 38.38,
-      "prompt_tokens": 27280,
-      "completion_tokens": 26518
+      "error": 12,
+      "total": 20,
+      "pass_rate_pct": 25.0,
+      "avg_duration_s": 34.11,
+      "prompt_tokens": 29461,
+      "completion_tokens": 29610
     },
     {
       "track": "saveforge",
       "model": "qwen3.8-flash",
       "pass": 3,
-      "fail": 12,
+      "fail": 14,
       "error": 4,
-      "total": 19,
-      "pass_rate_pct": 15.79,
-      "avg_duration_s": 72.98,
-      "prompt_tokens": 127892,
-      "completion_tokens": 95518
+      "total": 21,
+      "pass_rate_pct": 14.29,
+      "avg_duration_s": 68.35,
+      "prompt_tokens": 138956,
+      "completion_tokens": 101662
     },
     {
       "track": "saveforge",
@@ -298,6 +298,14 @@
   ],
   "gamedoctor_candidates": [
     {
+      "appid": "314030",
+      "name": "Guilty Gear X2 #Reload",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "354430",
       "name": "STAR WARS™: X-Wing Special Edition",
       "rating": "unknown",
@@ -366,8 +374,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 102579,
-      "records": 18
+      "bytes": 120448,
+      "records": 21
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -384,9 +392,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 1391,
-      "records": 8
+      "bytes": 1559,
+      "records": 9
     }
   ],
-  "updated_at_utc": "2026-12-19T18:49:31+00:00"
+  "updated_at_utc": "2026-12-20T00:49:31+00:00"
 }
