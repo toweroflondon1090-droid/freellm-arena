@@ -3,43 +3,67 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 21,
-      "fail": 37,
-      "error": 39,
-      "total": 97,
-      "pass_rate_pct": 21.65,
-      "artifacts_total": 21,
-      "prompt_tokens": 502129,
-      "completion_tokens": 356287,
-      "duration_seconds_sum": 4848.65,
-      "last_event_ts": 1797726926.9738238
+      "pass": 30,
+      "fail": 41,
+      "error": 44,
+      "total": 115,
+      "pass_rate_pct": 26.09,
+      "artifacts_total": 30,
+      "prompt_tokens": 613854,
+      "completion_tokens": 403407,
+      "duration_seconds_sum": 5424.43,
+      "last_event_ts": 1797748494.7700996
     },
     "fdroid_revival": {
-      "pass": 2,
-      "fail": 6,
+      "pass": 3,
+      "fail": 7,
       "error": 3,
-      "total": 11,
-      "pass_rate_pct": 18.18,
+      "total": 13,
+      "pass_rate_pct": 23.08,
       "artifacts_total": 1,
-      "prompt_tokens": 170686,
-      "completion_tokens": 67497,
-      "duration_seconds_sum": 1982.843,
-      "last_event_ts": 1797724594.6322641
+      "prompt_tokens": 205347,
+      "completion_tokens": 92068,
+      "duration_seconds_sum": 2597.59,
+      "last_event_ts": 1797746376.42255
     },
     "gamedoctor_steam": {
-      "pass": 12,
+      "pass": 15,
       "fail": 8,
       "error": 3,
-      "total": 23,
-      "pass_rate_pct": 52.17,
-      "artifacts_total": 12,
-      "prompt_tokens": 46806,
-      "completion_tokens": 22178,
-      "duration_seconds_sum": 991.52,
-      "last_event_ts": 1797725092.2637603
+      "total": 26,
+      "pass_rate_pct": 57.69,
+      "artifacts_total": 15,
+      "prompt_tokens": 60873,
+      "completion_tokens": 23022,
+      "duration_seconds_sum": 1013.182,
+      "last_event_ts": 1797746721.8719316
     }
   },
   "savebench_leaderboard": [
+    {
+      "track": "saveforge",
+      "model": "gpt-5.6-luna",
+      "pass": 8,
+      "fail": 11,
+      "error": 1,
+      "total": 20,
+      "pass_rate_pct": 40.0,
+      "avg_duration_s": 74.26,
+      "prompt_tokens": 127144,
+      "completion_tokens": 95756
+    },
+    {
+      "track": "saveforge",
+      "model": "agnes-3.0-flash",
+      "pass": 7,
+      "fail": 2,
+      "error": 1,
+      "total": 10,
+      "pass_rate_pct": 70.0,
+      "avg_duration_s": 38.05,
+      "prompt_tokens": 95893,
+      "completion_tokens": 34330
+    },
     {
       "track": "saveforge",
       "model": "auto:low",
@@ -51,18 +75,6 @@
       "avg_duration_s": 68.86,
       "prompt_tokens": 222400,
       "completion_tokens": 142049
-    },
-    {
-      "track": "saveforge",
-      "model": "gpt-5.6-luna",
-      "pass": 6,
-      "fail": 9,
-      "error": 1,
-      "total": 16,
-      "pass_rate_pct": 37.5,
-      "avg_duration_s": 80.74,
-      "prompt_tokens": 111312,
-      "completion_tokens": 82966
     },
     {
       "track": "saveforge",
@@ -87,6 +99,18 @@
       "avg_duration_s": 68.35,
       "prompt_tokens": 138956,
       "completion_tokens": 101662
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen-3.8-27b",
+      "pass": 0,
+      "fail": 0,
+      "error": 4,
+      "total": 4,
+      "pass_rate_pct": 0.0,
+      "avg_duration_s": 0.48,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
     },
     {
       "track": "saveforge",
@@ -330,6 +354,22 @@
       "notes": ""
     },
     {
+      "appid": "3900",
+      "name": "Sid Meier's Civilization IV",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "3920",
+      "name": "Sid Meier's Pirates!",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "441550",
       "name": "STAR WARS™ Rebellion",
       "rating": "unknown",
@@ -368,14 +408,22 @@
       "confidence": "high",
       "recommended_wrapper": "",
       "notes": ""
+    },
+    {
+      "appid": "925940",
+      "name": "Myst IV: Revelation",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
     }
   ],
   "datasets": [
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 120448,
-      "records": 21
+      "bytes": 177634,
+      "records": 30
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -392,9 +440,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 1559,
-      "records": 9
+      "bytes": 2059,
+      "records": 12
     }
   ],
-  "updated_at_utc": "2026-12-20T00:49:31+00:00"
+  "updated_at_utc": "2026-12-20T06:49:31+00:00"
 }

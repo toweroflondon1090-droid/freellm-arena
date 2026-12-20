@@ -32,6 +32,22 @@
     "notes": ""
   },
   {
+    "appid": "3900",
+    "name": "Sid Meier's Civilization IV",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "3920",
+    "name": "Sid Meier's Pirates!",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "441550",
     "name": "STAR WARS™ Rebellion",
     "rating": "unknown",
@@ -66,6 +82,14 @@
   {
     "appid": "925930",
     "name": "Myst III: Exile",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "925940",
+    "name": "Myst IV: Revelation",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
