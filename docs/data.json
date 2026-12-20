@@ -3,40 +3,40 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 34,
+      "pass": 35,
       "fail": 42,
-      "error": 57,
-      "total": 133,
-      "pass_rate_pct": 25.56,
-      "artifacts_total": 34,
-      "prompt_tokens": 639439,
-      "completion_tokens": 437614,
-      "duration_seconds_sum": 6800.157,
-      "last_event_ts": 1797770358.1180627
+      "error": 74,
+      "total": 151,
+      "pass_rate_pct": 23.18,
+      "artifacts_total": 35,
+      "prompt_tokens": 641736,
+      "completion_tokens": 445056,
+      "duration_seconds_sum": 8166.617,
+      "last_event_ts": 1797791939.6575472
     },
     "fdroid_revival": {
       "pass": 4,
       "fail": 7,
-      "error": 4,
-      "total": 15,
-      "pass_rate_pct": 26.67,
+      "error": 6,
+      "total": 17,
+      "pass_rate_pct": 23.53,
       "artifacts_total": 1,
       "prompt_tokens": 213252,
       "completion_tokens": 94747,
-      "duration_seconds_sum": 3101.929,
-      "last_event_ts": 1797767932.1026058
+      "duration_seconds_sum": 3562.196,
+      "last_event_ts": 1797789598.1452494
     },
     "gamedoctor_steam": {
-      "pass": 18,
+      "pass": 20,
       "fail": 8,
-      "error": 3,
-      "total": 29,
-      "pass_rate_pct": 62.07,
-      "artifacts_total": 18,
-      "prompt_tokens": 66605,
-      "completion_tokens": 23677,
-      "duration_seconds_sum": 1141.957,
-      "last_event_ts": 1797768352.1218517
+      "error": 5,
+      "total": 33,
+      "pass_rate_pct": 60.61,
+      "artifacts_total": 20,
+      "prompt_tokens": 71299,
+      "completion_tokens": 23953,
+      "duration_seconds_sum": 1585.746,
+      "last_event_ts": 1797790142.4998388
     }
   },
   "savebench_leaderboard": [
@@ -79,26 +79,26 @@
     {
       "track": "saveforge",
       "model": "gemini-3.8-flash",
-      "pass": 5,
+      "pass": 6,
       "fail": 3,
-      "error": 12,
-      "total": 20,
-      "pass_rate_pct": 25.0,
-      "avg_duration_s": 34.11,
-      "prompt_tokens": 29461,
-      "completion_tokens": 29610
+      "error": 21,
+      "total": 30,
+      "pass_rate_pct": 20.0,
+      "avg_duration_s": 34.02,
+      "prompt_tokens": 30572,
+      "completion_tokens": 30843
     },
     {
       "track": "saveforge",
       "model": "qwen3.8-flash",
       "pass": 3,
       "fail": 14,
-      "error": 6,
-      "total": 23,
-      "pass_rate_pct": 13.04,
-      "avg_duration_s": 75.49,
-      "prompt_tokens": 138956,
-      "completion_tokens": 101662
+      "error": 14,
+      "total": 31,
+      "pass_rate_pct": 9.68,
+      "avg_duration_s": 89.17,
+      "prompt_tokens": 140142,
+      "completion_tokens": 107871
     },
     {
       "track": "saveforge",
@@ -426,6 +426,14 @@
       "notes": ""
     },
     {
+      "appid": "8800",
+      "name": "Sid Meier's Civilization IV: Beyond the Sword",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "925930",
       "name": "Myst III: Exile",
       "rating": "unknown",
@@ -446,14 +454,14 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 196237,
-      "records": 34
+      "bytes": 200419,
+      "records": 35
     },
     {
       "name": "wrapper_conformance.jsonl",
       "path": "datasets/wrapper_conformance.jsonl",
-      "bytes": 25555,
-      "records": 3
+      "bytes": 33424,
+      "records": 4
     },
     {
       "name": "fdroid_revival_trajectories.jsonl",
@@ -464,9 +472,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 2560,
-      "records": 15
+      "bytes": 2749,
+      "records": 16
     }
   ],
-  "updated_at_utc": "2026-12-20T12:49:31+00:00"
+  "updated_at_utc": "2026-12-20T18:49:31+00:00"
 }
