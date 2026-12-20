@@ -1,5 +1,13 @@
 [
   {
+    "appid": "208110",
+    "name": "Myst V",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "314030",
     "name": "Guilty Gear X2 #Reload",
     "rating": "unknown",
@@ -48,6 +56,14 @@
     "notes": ""
   },
   {
+    "appid": "3990",
+    "name": "Sid Meier's Civilization IV: Warlords",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "441550",
     "name": "STAR WARS™ Rebellion",
     "rating": "unknown",
@@ -74,6 +90,14 @@
   {
     "appid": "63660",
     "name": "Myst: Masterpiece Edition",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "7600",
+    "name": "Sid Meier's Railroads!",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",

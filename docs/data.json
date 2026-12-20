@@ -3,43 +3,55 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 30,
-      "fail": 41,
-      "error": 44,
-      "total": 115,
-      "pass_rate_pct": 26.09,
-      "artifacts_total": 30,
-      "prompt_tokens": 613854,
-      "completion_tokens": 403407,
-      "duration_seconds_sum": 5424.43,
-      "last_event_ts": 1797748494.7700996
+      "pass": 34,
+      "fail": 42,
+      "error": 57,
+      "total": 133,
+      "pass_rate_pct": 25.56,
+      "artifacts_total": 34,
+      "prompt_tokens": 639439,
+      "completion_tokens": 437614,
+      "duration_seconds_sum": 6800.157,
+      "last_event_ts": 1797770358.1180627
     },
     "fdroid_revival": {
-      "pass": 3,
+      "pass": 4,
       "fail": 7,
-      "error": 3,
-      "total": 13,
-      "pass_rate_pct": 23.08,
+      "error": 4,
+      "total": 15,
+      "pass_rate_pct": 26.67,
       "artifacts_total": 1,
-      "prompt_tokens": 205347,
-      "completion_tokens": 92068,
-      "duration_seconds_sum": 2597.59,
-      "last_event_ts": 1797746376.42255
+      "prompt_tokens": 213252,
+      "completion_tokens": 94747,
+      "duration_seconds_sum": 3101.929,
+      "last_event_ts": 1797767932.1026058
     },
     "gamedoctor_steam": {
-      "pass": 15,
+      "pass": 18,
       "fail": 8,
       "error": 3,
-      "total": 26,
-      "pass_rate_pct": 57.69,
-      "artifacts_total": 15,
-      "prompt_tokens": 60873,
-      "completion_tokens": 23022,
-      "duration_seconds_sum": 1013.182,
-      "last_event_ts": 1797746721.8719316
+      "total": 29,
+      "pass_rate_pct": 62.07,
+      "artifacts_total": 18,
+      "prompt_tokens": 66605,
+      "completion_tokens": 23677,
+      "duration_seconds_sum": 1141.957,
+      "last_event_ts": 1797768352.1218517
     }
   },
   "savebench_leaderboard": [
+    {
+      "track": "saveforge",
+      "model": "auto:low",
+      "pass": 11,
+      "fail": 12,
+      "error": 7,
+      "total": 30,
+      "pass_rate_pct": 36.67,
+      "avg_duration_s": 81.65,
+      "prompt_tokens": 247985,
+      "completion_tokens": 176256
+    },
     {
       "track": "saveforge",
       "model": "gpt-5.6-luna",
@@ -66,18 +78,6 @@
     },
     {
       "track": "saveforge",
-      "model": "auto:low",
-      "pass": 7,
-      "fail": 11,
-      "error": 2,
-      "total": 20,
-      "pass_rate_pct": 35.0,
-      "avg_duration_s": 68.86,
-      "prompt_tokens": 222400,
-      "completion_tokens": 142049
-    },
-    {
-      "track": "saveforge",
       "model": "gemini-3.8-flash",
       "pass": 5,
       "fail": 3,
@@ -93,24 +93,12 @@
       "model": "qwen3.8-flash",
       "pass": 3,
       "fail": 14,
-      "error": 4,
-      "total": 21,
-      "pass_rate_pct": 14.29,
-      "avg_duration_s": 68.35,
+      "error": 6,
+      "total": 23,
+      "pass_rate_pct": 13.04,
+      "avg_duration_s": 75.49,
       "prompt_tokens": 138956,
       "completion_tokens": 101662
-    },
-    {
-      "track": "saveforge",
-      "model": "qwen-3.8-27b",
-      "pass": 0,
-      "fail": 0,
-      "error": 4,
-      "total": 4,
-      "pass_rate_pct": 0.0,
-      "avg_duration_s": 0.48,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
     },
     {
       "track": "saveforge",
@@ -133,6 +121,18 @@
       "total": 10,
       "pass_rate_pct": 0.0,
       "avg_duration_s": 5.31,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen-3.8-27b",
+      "pass": 0,
+      "fail": 0,
+      "error": 10,
+      "total": 10,
+      "pass_rate_pct": 0.0,
+      "avg_duration_s": 0.43,
       "prompt_tokens": 0,
       "completion_tokens": 0
     }
@@ -322,6 +322,14 @@
   ],
   "gamedoctor_candidates": [
     {
+      "appid": "208110",
+      "name": "Myst V",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "314030",
       "name": "Guilty Gear X2 #Reload",
       "rating": "unknown",
@@ -370,6 +378,14 @@
       "notes": ""
     },
     {
+      "appid": "3990",
+      "name": "Sid Meier's Civilization IV: Warlords",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "441550",
       "name": "STAR WARS™ Rebellion",
       "rating": "unknown",
@@ -402,6 +418,14 @@
       "notes": ""
     },
     {
+      "appid": "7600",
+      "name": "Sid Meier's Railroads!",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "925930",
       "name": "Myst III: Exile",
       "rating": "unknown",
@@ -422,8 +446,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 177634,
-      "records": 30
+      "bytes": 196237,
+      "records": 34
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -440,9 +464,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 2059,
-      "records": 12
+      "bytes": 2560,
+      "records": 15
     }
   ],
-  "updated_at_utc": "2026-12-20T06:49:31+00:00"
+  "updated_at_utc": "2026-12-20T12:49:31+00:00"
 }
