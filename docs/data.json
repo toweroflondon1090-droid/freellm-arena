@@ -3,40 +3,40 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 53,
+      "pass": 54,
       "fail": 51,
-      "error": 101,
-      "total": 205,
-      "pass_rate_pct": 25.85,
-      "artifacts_total": 53,
-      "prompt_tokens": 813423,
-      "completion_tokens": 558414,
-      "duration_seconds_sum": 11325.996,
-      "last_event_ts": 1797856930.555569
+      "error": 118,
+      "total": 223,
+      "pass_rate_pct": 24.22,
+      "artifacts_total": 54,
+      "prompt_tokens": 821016,
+      "completion_tokens": 576521,
+      "duration_seconds_sum": 12790.066,
+      "last_event_ts": 1797878791.715112
     },
     "fdroid_revival": {
-      "pass": 5,
+      "pass": 6,
       "fail": 8,
-      "error": 10,
-      "total": 23,
-      "pass_rate_pct": 21.74,
+      "error": 11,
+      "total": 25,
+      "pass_rate_pct": 24.0,
       "artifacts_total": 1,
-      "prompt_tokens": 247001,
-      "completion_tokens": 98846,
-      "duration_seconds_sum": 4917.357,
-      "last_event_ts": 1797854484.243803
+      "prompt_tokens": 252546,
+      "completion_tokens": 99277,
+      "duration_seconds_sum": 5312.326,
+      "last_event_ts": 1797876023.0833857
     },
     "gamedoctor_steam": {
-      "pass": 25,
+      "pass": 29,
       "fail": 8,
       "error": 9,
-      "total": 42,
-      "pass_rate_pct": 59.52,
-      "artifacts_total": 25,
-      "prompt_tokens": 94751,
-      "completion_tokens": 25320,
-      "duration_seconds_sum": 2214.816,
-      "last_event_ts": 1797854958.6358259
+      "total": 46,
+      "pass_rate_pct": 63.04,
+      "artifacts_total": 29,
+      "prompt_tokens": 97740,
+      "completion_tokens": 28771,
+      "duration_seconds_sum": 2452.456,
+      "last_event_ts": 1797876477.0906518
     }
   },
   "savebench_leaderboard": [
@@ -57,12 +57,24 @@
       "model": "agnes-3.0-flash",
       "pass": 11,
       "fail": 8,
-      "error": 1,
-      "total": 20,
-      "pass_rate_pct": 55.0,
-      "avg_duration_s": 47.81,
-      "prompt_tokens": 205403,
-      "completion_tokens": 81800
+      "error": 3,
+      "total": 22,
+      "pass_rate_pct": 50.0,
+      "avg_duration_s": 52.66,
+      "prompt_tokens": 207522,
+      "completion_tokens": 84930
+    },
+    {
+      "track": "saveforge",
+      "model": "gpt-5.6-luna",
+      "pass": 11,
+      "fail": 13,
+      "error": 16,
+      "total": 40,
+      "pass_rate_pct": 27.5,
+      "avg_duration_s": 99.48,
+      "prompt_tokens": 151528,
+      "completion_tokens": 134190
     },
     {
       "track": "saveforge",
@@ -78,25 +90,13 @@
     },
     {
       "track": "saveforge",
-      "model": "gpt-5.6-luna",
-      "pass": 10,
-      "fail": 13,
-      "error": 7,
-      "total": 30,
-      "pass_rate_pct": 33.33,
-      "avg_duration_s": 91.04,
-      "prompt_tokens": 146054,
-      "completion_tokens": 119213
-    },
-    {
-      "track": "saveforge",
       "model": "gemini-3.8-flash",
       "pass": 6,
       "fail": 3,
-      "error": 25,
-      "total": 34,
-      "pass_rate_pct": 17.65,
-      "avg_duration_s": 32.56,
+      "error": 31,
+      "total": 40,
+      "pass_rate_pct": 15.0,
+      "avg_duration_s": 28.02,
       "prompt_tokens": 30572,
       "completion_tokens": 30843
     },
@@ -348,6 +348,22 @@
       "notes": ""
     },
     {
+      "appid": "22650",
+      "name": "Alien Breed 2: Assault",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "22670",
+      "name": "Alien Breed 3: Descent",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "29900",
       "name": "Dark Sector",
       "rating": "unknown",
@@ -382,6 +398,14 @@
     {
       "appid": "33520",
       "name": "Tropico",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "34190",
+      "name": "Sonic and SEGA All Stars Racing",
       "rating": "unknown",
       "confidence": "high",
       "recommended_wrapper": "",
@@ -504,14 +528,14 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 304491,
-      "records": 53
+      "bytes": 308710,
+      "records": 54
     },
     {
       "name": "wrapper_conformance.jsonl",
       "path": "datasets/wrapper_conformance.jsonl",
-      "bytes": 33424,
-      "records": 4
+      "bytes": 41293,
+      "records": 5
     },
     {
       "name": "fdroid_revival_trajectories.jsonl",
@@ -522,9 +546,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 3609,
-      "records": 21
+      "bytes": 4119,
+      "records": 24
     }
   ],
-  "updated_at_utc": "2026-12-21T12:49:32+00:00"
+  "updated_at_utc": "2026-12-21T18:49:47+00:00"
 }

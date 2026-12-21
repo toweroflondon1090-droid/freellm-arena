@@ -16,6 +16,22 @@
     "notes": ""
   },
   {
+    "appid": "22650",
+    "name": "Alien Breed 2: Assault",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "22670",
+    "name": "Alien Breed 3: Descent",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "29900",
     "name": "Dark Sector",
     "rating": "unknown",
@@ -50,6 +66,14 @@
   {
     "appid": "33520",
     "name": "Tropico",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "34190",
+    "name": "Sonic and SEGA All Stars Racing",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
