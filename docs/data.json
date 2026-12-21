@@ -3,40 +3,40 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 35,
-      "fail": 42,
-      "error": 74,
-      "total": 151,
-      "pass_rate_pct": 23.18,
-      "artifacts_total": 35,
-      "prompt_tokens": 641736,
-      "completion_tokens": 445056,
-      "duration_seconds_sum": 8166.617,
-      "last_event_ts": 1797791939.6575472
+      "pass": 40,
+      "fail": 49,
+      "error": 80,
+      "total": 169,
+      "pass_rate_pct": 23.67,
+      "artifacts_total": 40,
+      "prompt_tokens": 737270,
+      "completion_tokens": 501593,
+      "duration_seconds_sum": 9888.677,
+      "last_event_ts": 1797813615.5073147
     },
     "fdroid_revival": {
       "pass": 4,
       "fail": 7,
-      "error": 6,
-      "total": 17,
-      "pass_rate_pct": 23.53,
+      "error": 8,
+      "total": 19,
+      "pass_rate_pct": 21.05,
       "artifacts_total": 1,
       "prompt_tokens": 213252,
       "completion_tokens": 94747,
-      "duration_seconds_sum": 3562.196,
-      "last_event_ts": 1797789598.1452494
+      "duration_seconds_sum": 3965.689,
+      "last_event_ts": 1797811139.5498238
     },
     "gamedoctor_steam": {
-      "pass": 20,
+      "pass": 22,
       "fail": 8,
-      "error": 5,
-      "total": 33,
-      "pass_rate_pct": 60.61,
-      "artifacts_total": 20,
-      "prompt_tokens": 71299,
-      "completion_tokens": 23953,
-      "duration_seconds_sum": 1585.746,
-      "last_event_ts": 1797790142.4998388
+      "error": 6,
+      "total": 36,
+      "pass_rate_pct": 61.11,
+      "artifacts_total": 22,
+      "prompt_tokens": 80683,
+      "completion_tokens": 24533,
+      "duration_seconds_sum": 1746.207,
+      "last_event_ts": 1797811610.2615523
     }
   },
   "savebench_leaderboard": [
@@ -54,27 +54,27 @@
     },
     {
       "track": "saveforge",
-      "model": "gpt-5.6-luna",
-      "pass": 8,
-      "fail": 11,
+      "model": "agnes-3.0-flash",
+      "pass": 10,
+      "fail": 7,
       "error": 1,
-      "total": 20,
-      "pass_rate_pct": 40.0,
-      "avg_duration_s": 74.26,
-      "prompt_tokens": 127144,
-      "completion_tokens": 95756
+      "total": 18,
+      "pass_rate_pct": 55.56,
+      "avg_duration_s": 47.59,
+      "prompt_tokens": 172517,
+      "completion_tokens": 67410
     },
     {
       "track": "saveforge",
-      "model": "agnes-3.0-flash",
-      "pass": 7,
-      "fail": 2,
-      "error": 1,
-      "total": 10,
-      "pass_rate_pct": 70.0,
-      "avg_duration_s": 38.05,
-      "prompt_tokens": 95893,
-      "completion_tokens": 34330
+      "model": "gpt-5.6-luna",
+      "pass": 10,
+      "fail": 13,
+      "error": 7,
+      "total": 30,
+      "pass_rate_pct": 33.33,
+      "avg_duration_s": 91.04,
+      "prompt_tokens": 146054,
+      "completion_tokens": 119213
     },
     {
       "track": "saveforge",
@@ -330,8 +330,24 @@
       "notes": ""
     },
     {
+      "appid": "29900",
+      "name": "Dark Sector",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "314030",
       "name": "Guilty Gear X2 #Reload",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "32430",
+      "name": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
       "rating": "unknown",
       "confidence": "high",
       "recommended_wrapper": "",
@@ -454,8 +470,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 200419,
-      "records": 35
+      "bytes": 231033,
+      "records": 40
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -472,9 +488,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 2749,
-      "records": 16
+      "bytes": 3108,
+      "records": 18
     }
   ],
-  "updated_at_utc": "2026-12-20T18:49:31+00:00"
+  "updated_at_utc": "2026-12-21T00:49:31+00:00"
 }

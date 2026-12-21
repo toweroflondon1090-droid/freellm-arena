@@ -8,8 +8,24 @@
     "notes": ""
   },
   {
+    "appid": "29900",
+    "name": "Dark Sector",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "314030",
     "name": "Guilty Gear X2 #Reload",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "32430",
+    "name": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
