@@ -3,54 +3,54 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 43,
-      "fail": 50,
-      "error": 94,
-      "total": 187,
-      "pass_rate_pct": 22.99,
-      "artifacts_total": 43,
-      "prompt_tokens": 791040,
-      "completion_tokens": 529135,
-      "duration_seconds_sum": 10532.332,
-      "last_event_ts": 1797835251.9717937
+      "pass": 53,
+      "fail": 51,
+      "error": 101,
+      "total": 205,
+      "pass_rate_pct": 25.85,
+      "artifacts_total": 53,
+      "prompt_tokens": 813423,
+      "completion_tokens": 558414,
+      "duration_seconds_sum": 11325.996,
+      "last_event_ts": 1797856930.555569
     },
     "fdroid_revival": {
-      "pass": 4,
+      "pass": 5,
       "fail": 8,
-      "error": 9,
-      "total": 21,
-      "pass_rate_pct": 19.05,
+      "error": 10,
+      "total": 23,
+      "pass_rate_pct": 21.74,
       "artifacts_total": 1,
       "prompt_tokens": 247001,
       "completion_tokens": 98846,
-      "duration_seconds_sum": 4515.782,
-      "last_event_ts": 1797832913.0408728
+      "duration_seconds_sum": 4917.357,
+      "last_event_ts": 1797854484.243803
     },
     "gamedoctor_steam": {
-      "pass": 24,
+      "pass": 25,
       "fail": 8,
-      "error": 7,
-      "total": 39,
-      "pass_rate_pct": 61.54,
-      "artifacts_total": 24,
-      "prompt_tokens": 90063,
-      "completion_tokens": 25073,
-      "duration_seconds_sum": 1910.911,
-      "last_event_ts": 1797833358.4171767
+      "error": 9,
+      "total": 42,
+      "pass_rate_pct": 59.52,
+      "artifacts_total": 25,
+      "prompt_tokens": 94751,
+      "completion_tokens": 25320,
+      "duration_seconds_sum": 2214.816,
+      "last_event_ts": 1797854958.6358259
     }
   },
   "savebench_leaderboard": [
     {
       "track": "saveforge",
       "model": "auto:low",
-      "pass": 13,
+      "pass": 15,
       "fail": 12,
-      "error": 11,
-      "total": 36,
-      "pass_rate_pct": 36.11,
-      "avg_duration_s": 83.03,
-      "prompt_tokens": 268869,
-      "completion_tokens": 189408
+      "error": 13,
+      "total": 40,
+      "pass_rate_pct": 37.5,
+      "avg_duration_s": 83.61,
+      "prompt_tokens": 270871,
+      "completion_tokens": 192192
     },
     {
       "track": "saveforge",
@@ -63,6 +63,18 @@
       "avg_duration_s": 47.81,
       "prompt_tokens": 205403,
       "completion_tokens": 81800
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen3.8-flash",
+      "pass": 11,
+      "fail": 15,
+      "error": 15,
+      "total": 41,
+      "pass_rate_pct": 26.83,
+      "avg_duration_s": 76.01,
+      "prompt_tokens": 160523,
+      "completion_tokens": 134366
     },
     {
       "track": "saveforge",
@@ -81,24 +93,12 @@
       "model": "gemini-3.8-flash",
       "pass": 6,
       "fail": 3,
-      "error": 21,
-      "total": 30,
-      "pass_rate_pct": 20.0,
-      "avg_duration_s": 34.02,
+      "error": 25,
+      "total": 34,
+      "pass_rate_pct": 17.65,
+      "avg_duration_s": 32.56,
       "prompt_tokens": 30572,
       "completion_tokens": 30843
-    },
-    {
-      "track": "saveforge",
-      "model": "qwen3.8-flash",
-      "pass": 3,
-      "fail": 14,
-      "error": 14,
-      "total": 31,
-      "pass_rate_pct": 9.68,
-      "avg_duration_s": 89.17,
-      "prompt_tokens": 140142,
-      "completion_tokens": 107871
     },
     {
       "track": "saveforge",
@@ -157,6 +157,16 @@
       "presets_count": 2,
       "solved_by_model": "gemini-3.8-flash",
       "verified_ts": 1797666530.6344428
+    },
+    {
+      "id": "n64_oot_sram_header",
+      "title": "Zelda: Ocarina of Time (N64 SRAM 64-byte Block)",
+      "platform": "N64",
+      "mode": "from_scratch",
+      "fields_count": 5,
+      "presets_count": 2,
+      "solved_by_model": "qwen3.8-flash",
+      "verified_ts": 1797846062.3408604
     },
     {
       "id": "n64_sm64_eeprom_slot",
@@ -322,6 +332,14 @@
   ],
   "gamedoctor_candidates": [
     {
+      "appid": "10680",
+      "name": "Aliens vs. Predator",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "208110",
       "name": "Myst V",
       "rating": "unknown",
@@ -486,8 +504,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 248257,
-      "records": 43
+      "bytes": 304491,
+      "records": 53
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -504,9 +522,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 3443,
-      "records": 20
+      "bytes": 3609,
+      "records": 21
     }
   ],
-  "updated_at_utc": "2026-12-21T06:49:31+00:00"
+  "updated_at_utc": "2026-12-21T12:49:32+00:00"
 }

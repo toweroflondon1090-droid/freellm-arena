@@ -1,5 +1,13 @@
 [
   {
+    "appid": "10680",
+    "name": "Aliens vs. Predator",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "208110",
     "name": "Myst V",
     "rating": "unknown",
