@@ -3,66 +3,66 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 40,
-      "fail": 49,
-      "error": 80,
-      "total": 169,
-      "pass_rate_pct": 23.67,
-      "artifacts_total": 40,
-      "prompt_tokens": 737270,
-      "completion_tokens": 501593,
-      "duration_seconds_sum": 9888.677,
-      "last_event_ts": 1797813615.5073147
+      "pass": 43,
+      "fail": 50,
+      "error": 94,
+      "total": 187,
+      "pass_rate_pct": 22.99,
+      "artifacts_total": 43,
+      "prompt_tokens": 791040,
+      "completion_tokens": 529135,
+      "duration_seconds_sum": 10532.332,
+      "last_event_ts": 1797835251.9717937
     },
     "fdroid_revival": {
       "pass": 4,
-      "fail": 7,
-      "error": 8,
-      "total": 19,
-      "pass_rate_pct": 21.05,
+      "fail": 8,
+      "error": 9,
+      "total": 21,
+      "pass_rate_pct": 19.05,
       "artifacts_total": 1,
-      "prompt_tokens": 213252,
-      "completion_tokens": 94747,
-      "duration_seconds_sum": 3965.689,
-      "last_event_ts": 1797811139.5498238
+      "prompt_tokens": 247001,
+      "completion_tokens": 98846,
+      "duration_seconds_sum": 4515.782,
+      "last_event_ts": 1797832913.0408728
     },
     "gamedoctor_steam": {
-      "pass": 22,
+      "pass": 24,
       "fail": 8,
-      "error": 6,
-      "total": 36,
-      "pass_rate_pct": 61.11,
-      "artifacts_total": 22,
-      "prompt_tokens": 80683,
-      "completion_tokens": 24533,
-      "duration_seconds_sum": 1746.207,
-      "last_event_ts": 1797811610.2615523
+      "error": 7,
+      "total": 39,
+      "pass_rate_pct": 61.54,
+      "artifacts_total": 24,
+      "prompt_tokens": 90063,
+      "completion_tokens": 25073,
+      "duration_seconds_sum": 1910.911,
+      "last_event_ts": 1797833358.4171767
     }
   },
   "savebench_leaderboard": [
     {
       "track": "saveforge",
       "model": "auto:low",
-      "pass": 11,
+      "pass": 13,
       "fail": 12,
-      "error": 7,
-      "total": 30,
-      "pass_rate_pct": 36.67,
-      "avg_duration_s": 81.65,
-      "prompt_tokens": 247985,
-      "completion_tokens": 176256
+      "error": 11,
+      "total": 36,
+      "pass_rate_pct": 36.11,
+      "avg_duration_s": 83.03,
+      "prompt_tokens": 268869,
+      "completion_tokens": 189408
     },
     {
       "track": "saveforge",
       "model": "agnes-3.0-flash",
-      "pass": 10,
-      "fail": 7,
+      "pass": 11,
+      "fail": 8,
       "error": 1,
-      "total": 18,
-      "pass_rate_pct": 55.56,
-      "avg_duration_s": 47.59,
-      "prompt_tokens": 172517,
-      "completion_tokens": 67410
+      "total": 20,
+      "pass_rate_pct": 55.0,
+      "avg_duration_s": 47.81,
+      "prompt_tokens": 205403,
+      "completion_tokens": 81800
     },
     {
       "track": "saveforge",
@@ -129,10 +129,10 @@
       "model": "qwen-3.8-27b",
       "pass": 0,
       "fail": 0,
-      "error": 10,
-      "total": 10,
+      "error": 20,
+      "total": 20,
       "pass_rate_pct": 0.0,
-      "avg_duration_s": 0.43,
+      "avg_duration_s": 0.44,
       "prompt_tokens": 0,
       "completion_tokens": 0
     }
@@ -354,6 +354,22 @@
       "notes": ""
     },
     {
+      "appid": "32440",
+      "name": "LEGO® Star Wars™: The Complete Saga",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "33520",
+      "name": "Tropico",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "354430",
       "name": "STAR WARS™: X-Wing Special Edition",
       "rating": "unknown",
@@ -470,8 +486,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 231033,
-      "records": 40
+      "bytes": 248257,
+      "records": 43
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -488,9 +504,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 3108,
-      "records": 18
+      "bytes": 3443,
+      "records": 20
     }
   ],
-  "updated_at_utc": "2026-12-21T00:49:31+00:00"
+  "updated_at_utc": "2026-12-21T06:49:31+00:00"
 }
