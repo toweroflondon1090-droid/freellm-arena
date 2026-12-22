@@ -136,6 +136,22 @@
     "notes": ""
   },
   {
+    "appid": "42140",
+    "name": "Hamilton's Great Adventure",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "42910",
+    "name": "Magicka",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "42960",
     "name": "Victoria II",
     "rating": "unknown",
@@ -156,6 +172,14 @@
     "name": "STAR WARS™: Rogue Squadron 3D",
     "rating": "unknown",
     "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "50130",
+    "name": "Mafia II (Classic)",
+    "rating": "unknown",
+    "confidence": "high",
     "recommended_wrapper": "",
     "notes": ""
   },

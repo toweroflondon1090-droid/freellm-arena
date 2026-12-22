@@ -3,43 +3,67 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 58,
-      "fail": 52,
+      "pass": 69,
+      "fail": 59,
       "error": 131,
-      "total": 241,
-      "pass_rate_pct": 24.07,
-      "artifacts_total": 58,
-      "prompt_tokens": 837776,
-      "completion_tokens": 597875,
-      "duration_seconds_sum": 13585.982,
-      "last_event_ts": 1797900287.8230605
+      "total": 259,
+      "pass_rate_pct": 26.64,
+      "artifacts_total": 69,
+      "prompt_tokens": 1027872,
+      "completion_tokens": 687905,
+      "duration_seconds_sum": 14240.832,
+      "last_event_ts": 1797921951.1948824
     },
     "fdroid_revival": {
       "pass": 7,
-      "fail": 8,
-      "error": 12,
-      "total": 27,
-      "pass_rate_pct": 25.93,
+      "fail": 9,
+      "error": 13,
+      "total": 29,
+      "pass_rate_pct": 24.14,
       "artifacts_total": 2,
-      "prompt_tokens": 259176,
-      "completion_tokens": 99563,
-      "duration_seconds_sum": 5850.84,
-      "last_event_ts": 1797897644.2179706
+      "prompt_tokens": 281673,
+      "completion_tokens": 102746,
+      "duration_seconds_sum": 6154.951,
+      "last_event_ts": 1797919208.977306
     },
     "gamedoctor_steam": {
-      "pass": 32,
+      "pass": 35,
       "fail": 8,
       "error": 9,
-      "total": 49,
-      "pass_rate_pct": 65.31,
-      "artifacts_total": 32,
-      "prompt_tokens": 111806,
-      "completion_tokens": 29815,
-      "duration_seconds_sum": 2462.909,
-      "last_event_ts": 1797898070.8397102
+      "total": 52,
+      "pass_rate_pct": 67.31,
+      "artifacts_total": 35,
+      "prompt_tokens": 125871,
+      "completion_tokens": 30753,
+      "duration_seconds_sum": 2476.14,
+      "last_event_ts": 1797919681.837283
     }
   },
   "savebench_leaderboard": [
+    {
+      "track": "saveforge",
+      "model": "auto:low",
+      "pass": 21,
+      "fail": 16,
+      "error": 13,
+      "total": 50,
+      "pass_rate_pct": 42.0,
+      "avg_duration_s": 69.54,
+      "prompt_tokens": 410451,
+      "completion_tokens": 236518
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen3.8-flash",
+      "pass": 16,
+      "fail": 18,
+      "error": 15,
+      "total": 49,
+      "pass_rate_pct": 32.65,
+      "avg_duration_s": 74.26,
+      "prompt_tokens": 211039,
+      "completion_tokens": 180070
+    },
     {
       "track": "saveforge",
       "model": "agnes-3.0-flash",
@@ -54,18 +78,6 @@
     },
     {
       "track": "saveforge",
-      "model": "auto:low",
-      "pass": 15,
-      "fail": 12,
-      "error": 13,
-      "total": 40,
-      "pass_rate_pct": 37.5,
-      "avg_duration_s": 83.61,
-      "prompt_tokens": 270871,
-      "completion_tokens": 192192
-    },
-    {
-      "track": "saveforge",
       "model": "gpt-5.6-luna",
       "pass": 11,
       "fail": 13,
@@ -75,18 +87,6 @@
       "avg_duration_s": 99.48,
       "prompt_tokens": 151528,
       "completion_tokens": 134190
-    },
-    {
-      "track": "saveforge",
-      "model": "qwen3.8-flash",
-      "pass": 11,
-      "fail": 15,
-      "error": 15,
-      "total": 41,
-      "pass_rate_pct": 26.83,
-      "avg_duration_s": 76.01,
-      "prompt_tokens": 160523,
-      "completion_tokens": 134366
     },
     {
       "track": "saveforge",
@@ -475,6 +475,22 @@
       "notes": ""
     },
     {
+      "appid": "42140",
+      "name": "Hamilton's Great Adventure",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "42910",
+      "name": "Magicka",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "42960",
       "name": "Victoria II",
       "rating": "unknown",
@@ -495,6 +511,14 @@
       "name": "STAR WARS™: Rogue Squadron 3D",
       "rating": "unknown",
       "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "50130",
+      "name": "Mafia II (Classic)",
+      "rating": "unknown",
+      "confidence": "high",
       "recommended_wrapper": "",
       "notes": ""
     },
@@ -559,8 +583,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 332450,
-      "records": 58
+      "bytes": 398297,
+      "records": 69
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -577,9 +601,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 4617,
-      "records": 27
+      "bytes": 5103,
+      "records": 30
     }
   ],
-  "updated_at_utc": "2026-12-22T00:49:47+00:00"
+  "updated_at_utc": "2026-12-22T06:49:49+00:00"
 }
