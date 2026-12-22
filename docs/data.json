@@ -3,43 +3,55 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 54,
-      "fail": 51,
-      "error": 118,
-      "total": 223,
-      "pass_rate_pct": 24.22,
-      "artifacts_total": 54,
-      "prompt_tokens": 821016,
-      "completion_tokens": 576521,
-      "duration_seconds_sum": 12790.066,
-      "last_event_ts": 1797878791.715112
+      "pass": 58,
+      "fail": 52,
+      "error": 131,
+      "total": 241,
+      "pass_rate_pct": 24.07,
+      "artifacts_total": 58,
+      "prompt_tokens": 837776,
+      "completion_tokens": 597875,
+      "duration_seconds_sum": 13585.982,
+      "last_event_ts": 1797900287.8230605
     },
     "fdroid_revival": {
-      "pass": 6,
+      "pass": 7,
       "fail": 8,
-      "error": 11,
-      "total": 25,
-      "pass_rate_pct": 24.0,
-      "artifacts_total": 1,
-      "prompt_tokens": 252546,
-      "completion_tokens": 99277,
-      "duration_seconds_sum": 5312.326,
-      "last_event_ts": 1797876023.0833857
+      "error": 12,
+      "total": 27,
+      "pass_rate_pct": 25.93,
+      "artifacts_total": 2,
+      "prompt_tokens": 259176,
+      "completion_tokens": 99563,
+      "duration_seconds_sum": 5850.84,
+      "last_event_ts": 1797897644.2179706
     },
     "gamedoctor_steam": {
-      "pass": 29,
+      "pass": 32,
       "fail": 8,
       "error": 9,
-      "total": 46,
-      "pass_rate_pct": 63.04,
-      "artifacts_total": 29,
-      "prompt_tokens": 97740,
-      "completion_tokens": 28771,
-      "duration_seconds_sum": 2452.456,
-      "last_event_ts": 1797876477.0906518
+      "total": 49,
+      "pass_rate_pct": 65.31,
+      "artifacts_total": 32,
+      "prompt_tokens": 111806,
+      "completion_tokens": 29815,
+      "duration_seconds_sum": 2462.909,
+      "last_event_ts": 1797898070.8397102
     }
   },
   "savebench_leaderboard": [
+    {
+      "track": "saveforge",
+      "model": "agnes-3.0-flash",
+      "pass": 15,
+      "fail": 9,
+      "error": 6,
+      "total": 30,
+      "pass_rate_pct": 50.0,
+      "avg_duration_s": 65.05,
+      "prompt_tokens": 224282,
+      "completion_tokens": 106284
+    },
     {
       "track": "saveforge",
       "model": "auto:low",
@@ -51,18 +63,6 @@
       "avg_duration_s": 83.61,
       "prompt_tokens": 270871,
       "completion_tokens": 192192
-    },
-    {
-      "track": "saveforge",
-      "model": "agnes-3.0-flash",
-      "pass": 11,
-      "fail": 8,
-      "error": 3,
-      "total": 22,
-      "pass_rate_pct": 50.0,
-      "avg_duration_s": 52.66,
-      "prompt_tokens": 207522,
-      "completion_tokens": 84930
     },
     {
       "track": "saveforge",
@@ -129,10 +129,10 @@
       "model": "qwen-3.8-27b",
       "pass": 0,
       "fail": 0,
-      "error": 20,
-      "total": 20,
+      "error": 30,
+      "total": 30,
       "pass_rate_pct": 0.0,
-      "avg_duration_s": 0.44,
+      "avg_duration_s": 0.39,
       "prompt_tokens": 0,
       "completion_tokens": 0
     }
@@ -328,6 +328,13 @@
       "repo": "https://github.com/NachiketaVadera/EBookDownloader",
       "model": "agnes-3.0-flash",
       "target_sdk": 35
+    },
+    {
+      "app_id": "aws.apps.usbDeviceEnumerator",
+      "name": "USB Device Info",
+      "repo": "https://github.com/alt236/USB-Device-Info---Android",
+      "model": "agnes-3.0-flash",
+      "target_sdk": 34
     }
   ],
   "gamedoctor_candidates": [
@@ -452,8 +459,24 @@
       "notes": ""
     },
     {
+      "appid": "39680",
+      "name": "The Guild II: Renaissance",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "3990",
       "name": "Sid Meier's Civilization IV: Warlords",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "42960",
+      "name": "Victoria II",
       "rating": "unknown",
       "confidence": "high",
       "recommended_wrapper": "",
@@ -470,6 +493,14 @@
     {
       "appid": "455910",
       "name": "STAR WARS™: Rogue Squadron 3D",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "57600",
+      "name": "Tropico 3: Absolute Power",
       "rating": "unknown",
       "confidence": "medium",
       "recommended_wrapper": "",
@@ -528,8 +559,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 308710,
-      "records": 54
+      "bytes": 332450,
+      "records": 58
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -540,15 +571,15 @@
     {
       "name": "fdroid_revival_trajectories.jsonl",
       "path": "datasets/fdroid_revival_trajectories.jsonl",
-      "bytes": 7790,
-      "records": 1
+      "bytes": 9761,
+      "records": 2
     },
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 4119,
-      "records": 24
+      "bytes": 4617,
+      "records": 27
     }
   ],
-  "updated_at_utc": "2026-12-21T18:49:47+00:00"
+  "updated_at_utc": "2026-12-22T00:49:47+00:00"
 }

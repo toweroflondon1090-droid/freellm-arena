@@ -1,0 +1,30 @@
+diff --git a/app/src/main/AndroidManifest.xml b/app/src/main/AndroidManifest.xml
+index 018392e..de6fff8 100644
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -1,6 +1,5 @@
+ <?xml version="1.0" encoding="utf-8"?>
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+-    package="aws.apps.usbDeviceEnumerator">
++<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ 
+     <uses-permission android:name="android.permission.INTERNET" />
+     <uses-permission
+@@ -14,8 +13,8 @@
+         android:icon="@mipmap/ic_launcher"
+         android:label="@string/app_name"
+         android:theme="@style/AppTheme">
+-        <activity android:name=".ui.usbinfo.UsbInfoActivity" />
+-        <activity android:name=".ui.debug.DebugActivity" />
++        <activity android:name=".ui.usbinfo.UsbInfoActivity" android:exported="false" />
++        <activity android:name=".ui.debug.DebugActivity" android:exported="false" />
+         <activity
+             android:name=".ui.main.MainActivity"
+             android:exported="true">
+@@ -26,4 +25,4 @@
+         </activity>
+     </application>
+ 
+-</manifest>
+\ No newline at end of file
++</manifest>

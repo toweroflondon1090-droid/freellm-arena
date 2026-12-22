@@ -1,0 +1,21 @@
+{
+  "app_id": "aws.apps.usbDeviceEnumerator",
+  "name": "USB Device Info",
+  "repo": "https://github.com/alt236/USB-Device-Info---Android",
+  "model": "agnes-3.0-flash",
+  "target_sdk": 34,
+  "apk_path": "./app/build/outputs/apk/debug/app-debug.apk",
+  "steps": [
+    {
+      "iter": 0,
+      "stage": "build",
+      "error": "erExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:174)\n\tat org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)\n\tat org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)\n\tat org.gradle.internal.work.DefaultConditionalExecutionQueue$Execution"
+    },
+    {
+      "iter": 1,
+      "stage": "pass",
+      "target_sdk": 34,
+      "error": ""
+    }
+  ]
+}

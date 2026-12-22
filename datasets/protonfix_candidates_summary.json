@@ -120,8 +120,24 @@
     "notes": ""
   },
   {
+    "appid": "39680",
+    "name": "The Guild II: Renaissance",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "3990",
     "name": "Sid Meier's Civilization IV: Warlords",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "42960",
+    "name": "Victoria II",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
@@ -138,6 +154,14 @@
   {
     "appid": "455910",
     "name": "STAR WARS™: Rogue Squadron 3D",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "57600",
+    "name": "Tropico 3: Absolute Power",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
