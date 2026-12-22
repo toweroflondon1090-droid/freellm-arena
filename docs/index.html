@@ -92,6 +92,13 @@
     <div class="kpis" id="kpis"></div>
 
     <section>
+      <h2>Blackboard Swarm A/B &amp; Collaboration Metrics <span>Hydra + SmolSwarm protocol</span></h2>
+      <table id="swarm-table"><thead><tr>
+        <th>Track</th><th>Solo Pass Rate</th><th>Swarm Pass Rate</th><th>Silent Agents</th><th>Board Posts</th><th>Qualified Traces</th>
+      </tr></thead><tbody></tbody></table>
+    </section>
+
+    <section>
       <h2>SaveBench Model Leaderboard <span>oracle: harness_roundtrip</span></h2>
       <table id="lb-table"><thead><tr>
         <th>Model</th><th>Pass Rate</th><th>Pass / Fail / Err</th><th>Avg Latency</th><th>Tokens</th>
@@ -163,6 +170,22 @@
           ['Wrapper Conformance', `${wtPass}/${wtResults.length}`, 'suites at 100% pass'],
           ['F-Droid Revivals', (data.fdroid_revivals || []).length, 'JDK 17 / targetSdk 35'],
         ].map(([l, v, h]) => `<div class="kpi"><div class="label">${esc(l)}</div><div class="val">${esc(v)}</div><div class="hint">${esc(h)}</div></div>`).join('');
+
+        const swMetrics = data.swarm_metrics || {};
+        document.querySelector('#swarm-table tbody').innerHTML = Object.entries(swMetrics).map(([track, st]) => {
+          const solo = st.solo || { pass: 0, total: 0, pass_rate_pct: 0 };
+          const sw = st.swarm || { pass: 0, total: 0, pass_rate_pct: 0 };
+          const sil = Number(st.silent_agent_pct || 0);
+          const silCls = sil <= 25 ? 'ok' : (sil <= 60 ? 'warn' : 'bad');
+          return `<tr>
+            <td class="mono">${esc(track)}</td>
+            <td class="mono">${Number(solo.pass_rate_pct || 0).toFixed(1)}% (${solo.pass}/${solo.total})</td>
+            <td class="mono">${Number(sw.pass_rate_pct || 0).toFixed(1)}% (${sw.pass}/${sw.total})</td>
+            <td><span class="pill ${silCls}">${sil.toFixed(1)}%</span></td>
+            <td class="mono">${fmtNum(st.board_posts_total)}</td>
+            <td class="mono">${fmtNum(st.qualified_traces_total)}</td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="6">No swarm A/B runs yet.</td></tr>';
 
         document.querySelector('#lb-table tbody').innerHTML = (data.savebench_leaderboard || []).map(r => {
           const pct = Number(r.pass_rate_pct || 0);

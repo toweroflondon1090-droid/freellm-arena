@@ -4,39 +4,89 @@
   "tracks": {
     "saveforge": {
       "pass": 69,
-      "fail": 59,
-      "error": 131,
-      "total": 259,
-      "pass_rate_pct": 26.64,
+      "fail": 60,
+      "error": 140,
+      "total": 269,
+      "pass_rate_pct": 25.65,
       "artifacts_total": 69,
-      "prompt_tokens": 1027872,
-      "completion_tokens": 687905,
-      "duration_seconds_sum": 14240.832,
-      "last_event_ts": 1797921951.1948824
+      "prompt_tokens": 1038446,
+      "completion_tokens": 696307,
+      "duration_seconds_sum": 14724.979,
+      "last_event_ts": 1797933444.677967
     },
     "fdroid_revival": {
       "pass": 7,
-      "fail": 9,
+      "fail": 10,
       "error": 13,
-      "total": 29,
-      "pass_rate_pct": 24.14,
+      "total": 30,
+      "pass_rate_pct": 23.33,
       "artifacts_total": 2,
-      "prompt_tokens": 281673,
-      "completion_tokens": 102746,
-      "duration_seconds_sum": 6154.951,
-      "last_event_ts": 1797919208.977306
+      "prompt_tokens": 298832,
+      "completion_tokens": 107387,
+      "duration_seconds_sum": 6265.439,
+      "last_event_ts": 1797929949.526976
     },
     "gamedoctor_steam": {
-      "pass": 35,
+      "pass": 37,
       "fail": 8,
       "error": 9,
-      "total": 52,
-      "pass_rate_pct": 67.31,
-      "artifacts_total": 35,
-      "prompt_tokens": 125871,
-      "completion_tokens": 30753,
-      "duration_seconds_sum": 2476.14,
-      "last_event_ts": 1797919681.837283
+      "total": 54,
+      "pass_rate_pct": 68.52,
+      "artifacts_total": 37,
+      "prompt_tokens": 128730,
+      "completion_tokens": 33808,
+      "duration_seconds_sum": 2501.512,
+      "last_event_ts": 1797933468.569882
+    }
+  },
+  "swarm_metrics": {
+    "saveforge": {
+      "solo": {
+        "pass": 0,
+        "fail": 0,
+        "error": 0,
+        "total": 0,
+        "pass_rate_pct": 0.0
+      },
+      "swarm": {
+        "pass": 0,
+        "fail": 1,
+        "error": 0,
+        "total": 1,
+        "pass_rate_pct": 0.0
+      },
+      "total_agents_sum": 3,
+      "active_posters_sum": 2,
+      "board_posts_total": 4,
+      "oracle_posts_total": 4,
+      "probe_posts_total": 4,
+      "cross_interactions_total": 1,
+      "qualified_traces_total": 0,
+      "silent_agent_pct": 33.33
+    },
+    "gamedoctor_steam": {
+      "solo": {
+        "pass": 0,
+        "fail": 0,
+        "error": 0,
+        "total": 0,
+        "pass_rate_pct": 0.0
+      },
+      "swarm": {
+        "pass": 1,
+        "fail": 0,
+        "error": 0,
+        "total": 1,
+        "pass_rate_pct": 100.0
+      },
+      "total_agents_sum": 3,
+      "active_posters_sum": 3,
+      "board_posts_total": 3,
+      "oracle_posts_total": 1,
+      "probe_posts_total": 0,
+      "cross_interactions_total": 0,
+      "qualified_traces_total": 0,
+      "silent_agent_pct": 0.0
     }
   },
   "savebench_leaderboard": [
@@ -57,10 +107,10 @@
       "model": "qwen3.8-flash",
       "pass": 16,
       "fail": 18,
-      "error": 15,
-      "total": 49,
-      "pass_rate_pct": 32.65,
-      "avg_duration_s": 74.26,
+      "error": 17,
+      "total": 51,
+      "pass_rate_pct": 31.37,
+      "avg_duration_s": 77.26,
       "prompt_tokens": 211039,
       "completion_tokens": 180070
     },
@@ -93,12 +143,24 @@
       "model": "gemini-3.8-flash",
       "pass": 6,
       "fail": 3,
-      "error": 31,
-      "total": 40,
-      "pass_rate_pct": 15.0,
-      "avg_duration_s": 28.02,
+      "error": 38,
+      "total": 47,
+      "pass_rate_pct": 12.77,
+      "avg_duration_s": 25.51,
       "prompt_tokens": 30572,
       "completion_tokens": 30843
+    },
+    {
+      "track": "saveforge",
+      "model": "swarm:none",
+      "pass": 0,
+      "fail": 1,
+      "error": 0,
+      "total": 1,
+      "pass_rate_pct": 0.0,
+      "avg_duration_s": 104.69,
+      "prompt_tokens": 10574,
+      "completion_tokens": 8402
     },
     {
       "track": "saveforge",
@@ -523,10 +585,26 @@
       "notes": ""
     },
     {
+      "appid": "55110",
+      "name": "Red Faction: Armageddon",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "57600",
       "name": "Tropico 3: Absolute Power",
       "rating": "unknown",
       "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "57690",
+      "name": "Tropico 4",
+      "rating": "unknown",
+      "confidence": "high",
       "recommended_wrapper": "",
       "notes": ""
     },
@@ -601,9 +679,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 5103,
-      "records": 30
+      "bytes": 5425,
+      "records": 32
     }
   ],
-  "updated_at_utc": "2026-12-22T06:49:49+00:00"
+  "updated_at_utc": "2026-12-22T09:57:48+00:00"
 }

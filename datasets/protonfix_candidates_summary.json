@@ -184,10 +184,26 @@
     "notes": ""
   },
   {
+    "appid": "55110",
+    "name": "Red Faction: Armageddon",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "57600",
     "name": "Tropico 3: Absolute Power",
     "rating": "unknown",
     "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "57690",
+    "name": "Tropico 4",
+    "rating": "unknown",
+    "confidence": "high",
     "recommended_wrapper": "",
     "notes": ""
   },
