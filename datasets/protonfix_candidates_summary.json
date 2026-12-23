@@ -8,6 +8,14 @@
     "notes": ""
   },
   {
+    "appid": "1262560",
+    "name": "Need for Speed™ Most Wanted",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "202530",
     "name": "SONIC THE HEDGEHOG 4 Episode I",
     "rating": "unknown",
@@ -84,6 +92,14 @@
     "name": "Robin's Island Adventure",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "323280",
+    "name": "Sea Legends: Phantasmal Light Collector's Edition",
+    "rating": "unknown",
+    "confidence": "medium",
     "recommended_wrapper": "",
     "notes": ""
   },
