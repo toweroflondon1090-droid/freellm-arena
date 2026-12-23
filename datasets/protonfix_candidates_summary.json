@@ -96,6 +96,30 @@
     "notes": ""
   },
   {
+    "appid": "235620",
+    "name": "Small World",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "244070",
+    "name": "Sid Meier's Ace Patrol",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "244090",
+    "name": "Sid Meier's Ace Patrol: Pacific Skies",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "29900",
     "name": "Dark Sector",
     "rating": "unknown",
