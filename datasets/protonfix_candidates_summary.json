@@ -48,8 +48,32 @@
     "notes": ""
   },
   {
+    "appid": "211500",
+    "name": "RaceRoom Racing Experience ",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "213610",
     "name": "Sonic Adventure™ 2 ",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "218620",
+    "name": "PAYDAY 2",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "225080",
+    "name": "Brothers - A Tale of Two Sons",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
