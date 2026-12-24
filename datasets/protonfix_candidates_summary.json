@@ -96,6 +96,14 @@
     "notes": ""
   },
   {
+    "appid": "232890",
+    "name": "Stronghold Crusader 2",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "235620",
     "name": "Small World",
     "rating": "unknown",
@@ -114,6 +122,14 @@
   {
     "appid": "244090",
     "name": "Sid Meier's Ace Patrol: Pacific Skies",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "244430",
+    "name": "realMyst: Masterpiece Edition",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
@@ -204,6 +220,14 @@
     "name": "STAR WARS™: X-Wing Alliance™",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "365960",
+    "name": "rFactor 2",
+    "rating": "unknown",
+    "confidence": "medium",
     "recommended_wrapper": "",
     "notes": ""
   },
