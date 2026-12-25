@@ -152,10 +152,34 @@
     "notes": ""
   },
   {
+    "appid": "266310",
+    "name": "GameGuru Classic",
+    "rating": "unknown",
+    "confidence": "low",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "279460",
     "name": "IHF Handball Challenge 14",
     "rating": "unknown",
     "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "282210",
+    "name": "Sid Meier's Starships",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "285740",
+    "name": "Kitty Powers' Matchmaker",
+    "rating": "unknown",
+    "confidence": "high",
     "recommended_wrapper": "",
     "notes": ""
   },
