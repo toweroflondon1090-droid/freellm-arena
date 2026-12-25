@@ -224,6 +224,14 @@
     "notes": ""
   },
   {
+    "appid": "318020",
+    "name": "Act of Aggression",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "323260",
     "name": "Robin's Island Adventure",
     "rating": "unknown",
@@ -274,6 +282,22 @@
   {
     "appid": "342630",
     "name": "Witch's Pranks: Frog's Fortune Collector's Edition",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "350770",
+    "name": "Giana Sisters 2D",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "351860",
+    "name": "Cultures - Northland",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
