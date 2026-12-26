@@ -3,74 +3,74 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 239,
-      "fail": 205,
-      "error": 218,
-      "total": 662,
-      "pass_rate_pct": 36.1,
-      "artifacts_total": 239,
-      "prompt_tokens": 3860689,
-      "completion_tokens": 3255360,
-      "duration_seconds_sum": 48224.228,
-      "last_event_ts": 1798256855.6063623
+      "pass": 253,
+      "fail": 214,
+      "error": 223,
+      "total": 690,
+      "pass_rate_pct": 36.67,
+      "artifacts_total": 253,
+      "prompt_tokens": 4182421,
+      "completion_tokens": 3546205,
+      "duration_seconds_sum": 49945.84,
+      "last_event_ts": 1798278823.5801504
     },
     "fdroid_revival": {
       "pass": 7,
       "fail": 28,
-      "error": 24,
-      "total": 59,
-      "pass_rate_pct": 11.86,
+      "error": 26,
+      "total": 61,
+      "pass_rate_pct": 11.48,
       "artifacts_total": 2,
-      "prompt_tokens": 872422,
-      "completion_tokens": 362047,
-      "duration_seconds_sum": 15820.31,
-      "last_event_ts": 1798254652.3931108
+      "prompt_tokens": 887620,
+      "completion_tokens": 365897,
+      "duration_seconds_sum": 16097.444,
+      "last_event_ts": 1798275848.7656558
     },
     "gamedoctor_steam": {
-      "pass": 74,
+      "pass": 76,
       "fail": 8,
-      "error": 21,
-      "total": 103,
-      "pass_rate_pct": 71.84,
-      "artifacts_total": 74,
-      "prompt_tokens": 283559,
-      "completion_tokens": 74865,
-      "duration_seconds_sum": 4634.765,
-      "last_event_ts": 1798251229.280869
+      "error": 22,
+      "total": 106,
+      "pass_rate_pct": 71.7,
+      "artifacts_total": 76,
+      "prompt_tokens": 292938,
+      "completion_tokens": 75347,
+      "duration_seconds_sum": 4701.605,
+      "last_event_ts": 1798272895.9677653
     }
   },
   "swarm_metrics": {
     "saveforge": {
       "solo": {
-        "pass": 77,
-        "fail": 46,
-        "error": 78,
-        "total": 201,
-        "pass_rate_pct": 38.31
+        "pass": 81,
+        "fail": 51,
+        "error": 83,
+        "total": 215,
+        "pass_rate_pct": 37.67
       },
       "swarm": {
-        "pass": 93,
-        "fail": 100,
+        "pass": 103,
+        "fail": 104,
         "error": 0,
-        "total": 193,
-        "pass_rate_pct": 48.19
+        "total": 207,
+        "pass_rate_pct": 49.76
       },
-      "total_agents_sum": 579,
-      "active_posters_sum": 342,
-      "board_posts_total": 491,
-      "oracle_posts_total": 405,
-      "probe_posts_total": 269,
-      "cross_interactions_total": 94,
-      "qualified_traces_total": 5,
-      "silent_agent_pct": 40.93
+      "total_agents_sum": 621,
+      "active_posters_sum": 372,
+      "board_posts_total": 535,
+      "oracle_posts_total": 449,
+      "probe_posts_total": 290,
+      "cross_interactions_total": 101,
+      "qualified_traces_total": 6,
+      "silent_agent_pct": 40.1
     },
     "gamedoctor_steam": {
       "solo": {
-        "pass": 30,
+        "pass": 32,
         "fail": 3,
         "error": 0,
-        "total": 33,
-        "pass_rate_pct": 90.91
+        "total": 35,
+        "pass_rate_pct": 91.43
       },
       "swarm": {
         "pass": 8,
@@ -98,57 +98,57 @@
       },
       "swarm": {
         "pass": 6,
-        "fail": 569,
+        "fail": 641,
         "error": 0,
-        "total": 575,
-        "pass_rate_pct": 1.04
+        "total": 647,
+        "pass_rate_pct": 0.93
       },
-      "total_agents_sum": 1196,
-      "active_posters_sum": 771,
-      "board_posts_total": 1364,
-      "oracle_posts_total": 1814,
+      "total_agents_sum": 1340,
+      "active_posters_sum": 885,
+      "board_posts_total": 1555,
+      "oracle_posts_total": 2054,
       "probe_posts_total": 0,
-      "cross_interactions_total": 320,
+      "cross_interactions_total": 364,
       "qualified_traces_total": 0,
-      "silent_agent_pct": 35.54
+      "silent_agent_pct": 33.96
     },
     "fdroid_revival": {
       "solo": {
         "pass": 0,
         "fail": 18,
-        "error": 12,
-        "total": 30,
+        "error": 13,
+        "total": 31,
         "pass_rate_pct": 0.0
       },
       "swarm": {
         "pass": 0,
-        "fail": 29,
+        "fail": 30,
         "error": 0,
-        "total": 29,
+        "total": 30,
         "pass_rate_pct": 0.0
       },
-      "total_agents_sum": 87,
-      "active_posters_sum": 65,
-      "board_posts_total": 121,
-      "oracle_posts_total": 121,
+      "total_agents_sum": 90,
+      "active_posters_sum": 67,
+      "board_posts_total": 125,
+      "oracle_posts_total": 125,
       "probe_posts_total": 0,
-      "cross_interactions_total": 46,
+      "cross_interactions_total": 47,
       "qualified_traces_total": 0,
-      "silent_agent_pct": 25.29
+      "silent_agent_pct": 25.56
     }
   },
   "savebench_leaderboard": [
     {
       "track": "saveforge",
       "model": "swarm:poolside/laguna-xs-2.1",
-      "pass": 48,
+      "pass": 51,
       "fail": 0,
       "error": 0,
-      "total": 48,
+      "total": 51,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 92.93,
-      "prompt_tokens": 327372,
-      "completion_tokens": 459722
+      "avg_duration_s": 92.87,
+      "prompt_tokens": 345014,
+      "completion_tokens": 482142
     },
     {
       "track": "saveforge",
@@ -165,14 +165,38 @@
     {
       "track": "saveforge",
       "model": "auto:low",
-      "pass": 30,
-      "fail": 20,
-      "error": 32,
+      "pass": 33,
+      "fail": 23,
+      "error": 34,
+      "total": 90,
+      "pass_rate_pct": 36.67,
+      "avg_duration_s": 71.32,
+      "prompt_tokens": 626092,
+      "completion_tokens": 329676
+    },
+    {
+      "track": "saveforge",
+      "model": "swarm:agnes-2.5-flash",
+      "pass": 31,
+      "fail": 0,
+      "error": 0,
+      "total": 31,
+      "pass_rate_pct": 100.0,
+      "avg_duration_s": 58.88,
+      "prompt_tokens": 706747,
+      "completion_tokens": 794576
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen3.8-flash",
+      "pass": 29,
+      "fail": 26,
+      "error": 27,
       "total": 82,
-      "pass_rate_pct": 36.59,
-      "avg_duration_s": 74.79,
-      "prompt_tokens": 563686,
-      "completion_tokens": 305900
+      "pass_rate_pct": 35.37,
+      "avg_duration_s": 78.72,
+      "prompt_tokens": 318012,
+      "completion_tokens": 273934
     },
     {
       "track": "saveforge",
@@ -185,30 +209,6 @@
       "avg_duration_s": 91.62,
       "prompt_tokens": 515616,
       "completion_tokens": 377102
-    },
-    {
-      "track": "saveforge",
-      "model": "qwen3.8-flash",
-      "pass": 28,
-      "fail": 24,
-      "error": 27,
-      "total": 79,
-      "pass_rate_pct": 35.44,
-      "avg_duration_s": 77.44,
-      "prompt_tokens": 298803,
-      "completion_tokens": 257064
-    },
-    {
-      "track": "saveforge",
-      "model": "swarm:agnes-2.5-flash",
-      "pass": 27,
-      "fail": 0,
-      "error": 0,
-      "total": 27,
-      "pass_rate_pct": 100.0,
-      "avg_duration_s": 62.11,
-      "prompt_tokens": 605614,
-      "completion_tokens": 673981
     },
     {
       "track": "saveforge",
@@ -237,14 +237,14 @@
     {
       "track": "saveforge",
       "model": "swarm:gemini-3.5-flash",
-      "pass": 4,
+      "pass": 5,
       "fail": 0,
       "error": 0,
-      "total": 4,
+      "total": 5,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 123.92,
-      "prompt_tokens": 7893,
-      "completion_tokens": 23890
+      "avg_duration_s": 129.27,
+      "prompt_tokens": 12614,
+      "completion_tokens": 25978
     },
     {
       "track": "saveforge",
@@ -263,12 +263,24 @@
       "model": "qwen-3.8-27b",
       "pass": 3,
       "fail": 1,
-      "error": 58,
-      "total": 62,
-      "pass_rate_pct": 4.84,
-      "avg_duration_s": 6.24,
+      "error": 61,
+      "total": 65,
+      "pass_rate_pct": 4.62,
+      "avg_duration_s": 5.97,
       "prompt_tokens": 11635,
       "completion_tokens": 15945
+    },
+    {
+      "track": "saveforge",
+      "model": "swarm:@cf/openai/gpt-oss-120b",
+      "pass": 1,
+      "fail": 0,
+      "error": 0,
+      "total": 1,
+      "pass_rate_pct": 100.0,
+      "avg_duration_s": 120.32,
+      "prompt_tokens": 10779,
+      "completion_tokens": 9808
     },
     {
       "track": "saveforge",
@@ -293,6 +305,18 @@
       "avg_duration_s": 69.7,
       "prompt_tokens": 2262,
       "completion_tokens": 12951
+    },
+    {
+      "track": "saveforge",
+      "model": "swarm:qwen/qwen3.7-flash:free",
+      "pass": 1,
+      "fail": 0,
+      "error": 0,
+      "total": 1,
+      "pass_rate_pct": 100.0,
+      "avg_duration_s": 69.43,
+      "prompt_tokens": 17546,
+      "completion_tokens": 19969
     },
     {
       "track": "saveforge",
@@ -334,13 +358,13 @@
       "track": "saveforge",
       "model": "swarm:none",
       "pass": 0,
-      "fail": 100,
+      "fail": 104,
       "error": 0,
-      "total": 100,
+      "total": 104,
       "pass_rate_pct": 0.0,
-      "avg_duration_s": 133.65,
-      "prompt_tokens": 696664,
-      "completion_tokens": 620935
+      "avg_duration_s": 131.72,
+      "prompt_tokens": 784960,
+      "completion_tokens": 696254
     }
   ],
   "verified_games": [
@@ -913,6 +937,22 @@
       "notes": ""
     },
     {
+      "appid": "384310",
+      "name": "Dead In Bermuda",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "389160",
+      "name": "Shadow Ninja: Apocalypse",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "3900",
       "name": "Sid Meier's Civilization IV",
       "rating": "unknown",
@@ -1069,14 +1109,14 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 1379009,
-      "records": 239
+      "bytes": 1461921,
+      "records": 253
     },
     {
       "name": "swarm_traces_verified.jsonl",
       "path": "datasets/swarm_traces_verified.jsonl",
-      "bytes": 113184,
-      "records": 5
+      "bytes": 138958,
+      "records": 6
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -1093,9 +1133,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 11028,
-      "records": 65
+      "bytes": 11363,
+      "records": 67
     }
   ],
-  "updated_at_utc": "2026-12-26T03:59:31+00:00"
+  "updated_at_utc": "2026-12-26T09:59:31+00:00"
 }
