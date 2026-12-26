@@ -168,6 +168,14 @@
     "notes": ""
   },
   {
+    "appid": "281610",
+    "name": "Homeworld: Deserts of Kharak",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "282210",
     "name": "Sid Meier's Starships",
     "rating": "unknown",
@@ -410,6 +418,14 @@
   {
     "appid": "3990",
     "name": "Sid Meier's Civilization IV: Warlords",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "420740",
+    "name": "The Deed",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
