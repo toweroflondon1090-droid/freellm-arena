@@ -408,6 +408,14 @@
     "notes": ""
   },
   {
+    "appid": "381210",
+    "name": "Dead by Daylight",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "384310",
     "name": "Dead In Bermuda",
     "rating": "unknown",
@@ -482,6 +490,14 @@
   {
     "appid": "42960",
     "name": "Victoria II",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "431710",
+    "name": "Space Pilgrim Episode II: Epsilon Indi",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
