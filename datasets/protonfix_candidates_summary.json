@@ -344,6 +344,14 @@
     "notes": ""
   },
   {
+    "appid": "360430",
+    "name": "Mafia III: Definitive Edition",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "361670",
     "name": "STAR WARS™: X-Wing Alliance™",
     "rating": "unknown",
@@ -354,6 +362,14 @@
   {
     "appid": "365960",
     "name": "rFactor 2",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "368430",
+    "name": "Through the Woods",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
@@ -380,6 +396,14 @@
     "name": "Splendor",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "377360",
+    "name": "Western Press",
+    "rating": "unknown",
+    "confidence": "medium",
     "recommended_wrapper": "",
     "notes": ""
   },
