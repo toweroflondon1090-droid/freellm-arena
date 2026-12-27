@@ -536,8 +536,32 @@
     "notes": ""
   },
   {
+    "appid": "447020",
+    "name": "Farming Simulator 17",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "448510",
+    "name": "Overcooked",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "455910",
     "name": "STAR WARS™: Rogue Squadron 3D",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "460960",
+    "name": "The Deed: Dynasty",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
