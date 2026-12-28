@@ -464,6 +464,14 @@
     "notes": ""
   },
   {
+    "appid": "40960",
+    "name": "Stronghold 2",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "420740",
     "name": "The Deed",
     "rating": "unknown",
@@ -628,6 +636,22 @@
     "name": "Red Faction: Armageddon",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "556280",
+    "name": "Neon Prism",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "569610",
+    "name": "Distant Space",
+    "rating": "unknown",
+    "confidence": "low",
     "recommended_wrapper": "",
     "notes": ""
   },
