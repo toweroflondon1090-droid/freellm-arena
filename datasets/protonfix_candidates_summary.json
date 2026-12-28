@@ -112,6 +112,14 @@
     "notes": ""
   },
   {
+    "appid": "236110",
+    "name": "Dungeon Defenders II",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "244070",
     "name": "Sid Meier's Ace Patrol",
     "rating": "unknown",
@@ -160,6 +168,14 @@
     "notes": ""
   },
   {
+    "appid": "268130",
+    "name": "Heat Signature",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "279460",
     "name": "IHF Handball Challenge 14",
     "rating": "unknown",
@@ -194,6 +210,14 @@
   {
     "appid": "288470",
     "name": "Fable Anniversary",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "291550",
+    "name": "Brawlhalla",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
