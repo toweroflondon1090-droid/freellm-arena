@@ -600,6 +600,30 @@
     "notes": ""
   },
   {
+    "appid": "526980",
+    "name": "Handball 17",
+    "rating": "unknown",
+    "confidence": "low",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "527710",
+    "name": "Crown Champion: Legends of the Arena",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "550390",
+    "name": "Kingdom of Aurelia: Mystery of the Poisoned Dagger",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "55110",
     "name": "Red Faction: Armageddon",
     "rating": "unknown",
