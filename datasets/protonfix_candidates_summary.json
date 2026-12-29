@@ -472,6 +472,14 @@
     "notes": ""
   },
   {
+    "appid": "386180",
+    "name": "Crossout Remastered",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "389160",
     "name": "Shadow Ninja: Apocalypse",
     "rating": "unknown",
@@ -496,6 +504,14 @@
     "notes": ""
   },
   {
+    "appid": "392110",
+    "name": "ENDLESS Space™ 2",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "39680",
     "name": "The Guild II: Renaissance",
     "rating": "unknown",
@@ -506,6 +522,14 @@
   {
     "appid": "3990",
     "name": "Sid Meier's Civilization IV: Warlords",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "404540",
+    "name": "Nex Machina",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",

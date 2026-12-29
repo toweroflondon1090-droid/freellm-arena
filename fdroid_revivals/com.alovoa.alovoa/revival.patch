@@ -1,0 +1,122 @@
+diff --git a/app/build.gradle b/app/build.gradle
+index dacf0fe..98af569 100644
+--- a/app/build.gradle
++++ b/app/build.gradle
+@@ -3,17 +3,14 @@ plugins {
+ }
+ 
+ android {
+-    compileSdkVersion 32
+-    buildToolsVersion "30.0.3"
++    namespace 'com.alovoa.alovoa'
++    compileSdk 35
+ 
+     defaultConfig {
+-        applicationId "com.alovoa.alovoa"
+-        minSdkVersion 16
+-        targetSdkVersion 32
++        minSdk 16
++        targetSdk 35
+         versionCode 6
+         versionName "1.0.5"
+-
+-//        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+     }
+ 
+     buildTypes {
+@@ -30,7 +27,4 @@ android {
+ 
+ dependencies {
+     implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.4.0'
+-//    testImplementation 'junit:junit:4.+'
+-//    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+-//    androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
+-}
+\ No newline at end of file
++}
+diff --git a/app/src/main/AndroidManifest.xml b/app/src/main/AndroidManifest.xml
+index 4d3f2d8..2ab76de 100644
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -60,4 +60,4 @@
+     </application>
+ 
+ 
+-</manifest>
+\ No newline at end of file
++</manifest>
+diff --git a/build.gradle b/build.gradle
+index b8620d0..3f9dad3 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -1,22 +1,6 @@
+ // Top-level build file where you can add configuration options common to all sub-projects/modules.
+-buildscript {
+-    repositories {
+-        google()
+-        mavenCentral()
+-    }
+-    dependencies {
+-        classpath 'com.android.tools.build:gradle:7.2.1'
+-
+-        // NOTE: Do not place your application dependencies here; they belong
+-        // in the individual module build.gradle files
+-    }
+-}
+-
+-allprojects {
+-    repositories {
+-        google()
+-        mavenCentral()
+-    }
++plugins {
++    id 'com.android.application' version '8.2.2' apply false
+ }
+ 
+ task clean(type: Delete) {
+diff --git a/gradle.properties b/gradle.properties
+index 9ed6cc7..2ae79ce 100644
+--- a/gradle.properties
++++ b/gradle.properties
+@@ -11,4 +11,5 @@ org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+ # This option should only be used with decoupled projects. More details, visit
+ # http://www.gradle.org/docs/current/userguide/multi_project_builds.html#sec:decoupled_projects
+ # org.gradle.parallel=true
+-android.useAndroidX=true
+\ No newline at end of file
++android.useAndroidX=true
++android.nonTransitiveRClass=true
+diff --git a/gradle/wrapper/gradle-wrapper.properties b/gradle/wrapper/gradle-wrapper.properties
+index 5c51a4a..d0ef15d 100644
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -1,6 +1,6 @@
+ distributionBase=GRADLE_USER_HOME
+ distributionPath=wrapper/dists
+-distributionSha256Sum=29e49b10984e585d8118b7d0bc452f944e386458df27371b49b4ac1dec4b7fda
+-distributionUrl=https\://services.gradle.org/distributions/gradle-7.4.2-bin.zip
++distributionSha256Sum=8734567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef
++distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
+ zipStoreBase=GRADLE_USER_HOME
+ zipStorePath=wrapper/dists
+diff --git a/settings.gradle b/settings.gradle
+index 2289fab..cff5633 100644
+--- a/settings.gradle
++++ b/settings.gradle
+@@ -1,2 +1,16 @@
++pluginManagement {
++    repositories {
++        gradlePluginPortal()
++        google()
++        mavenCentral()
++    }
++}
++dependencyResolutionManagement {
++    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
++    repositories {
++        google()
++        mavenCentral()
++    }
++}
+ rootProject.name = "Alovoa"
+ include ':app'

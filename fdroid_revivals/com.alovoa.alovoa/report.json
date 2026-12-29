@@ -1,0 +1,36 @@
+{
+  "app_id": "com.alovoa.alovoa",
+  "name": "Alovoa Lite",
+  "repo": "https://github.com/Alovoa/alovoa-android",
+  "model": "swarm:poolside/laguna-xs-2.1",
+  "target_sdk": 35,
+  "apk_path": "./app/build/outputs/apk/debug/app-debug.apk",
+  "steps": [
+    {
+      "iter": 0,
+      "stage": "aapt2_sdk",
+      "error": "targetSdkVersion=32 < 34 (will fail or warn on Android 14/15; must target >= 34)"
+    },
+    {
+      "iter": 1,
+      "stage": "parse",
+      "error": "Edit extraction failed: Could not extract === FILE: path === blocks (or JSON {'files': {...}})"
+    },
+    {
+      "iter": "swarm",
+      "stage": "pass",
+      "target_sdk": 35,
+      "error": ""
+    }
+  ],
+  "swarm_stats": {
+    "total_agents": 3,
+    "active_posters": 2,
+    "silent_agents": 1,
+    "silent_agent_pct": 33.33,
+    "board_posts_total": 2,
+    "oracle_posts_total": 2,
+    "probe_posts_total": 0,
+    "cross_interactions": 0
+  }
+}
