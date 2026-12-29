@@ -328,6 +328,14 @@
     "notes": ""
   },
   {
+    "appid": "346110",
+    "name": "ARK: Survival Evolved",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "350770",
     "name": "Giana Sisters 2D",
     "rating": "unknown",
@@ -364,6 +372,14 @@
     "name": "STAR WARS™: TIE Fighter Special Edition",
     "rating": "unknown",
     "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "355790",
+    "name": "Styx: Shards of Darkness",
+    "rating": "unknown",
+    "confidence": "high",
     "recommended_wrapper": "",
     "notes": ""
   },
@@ -428,6 +444,14 @@
     "name": "Western Press",
     "rating": "unknown",
     "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "378540",
+    "name": "The Surge",
+    "rating": "unknown",
+    "confidence": "high",
     "recommended_wrapper": "",
     "notes": ""
   },
