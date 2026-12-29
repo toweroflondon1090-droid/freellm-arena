@@ -680,8 +680,24 @@
     "notes": ""
   },
   {
+    "appid": "471810",
+    "name": "Death Squared",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "474960",
     "name": "Quantum Break",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "484900",
+    "name": "Aven Colony",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
@@ -698,6 +714,14 @@
   {
     "appid": "50130",
     "name": "Mafia II (Classic)",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "503560",
+    "name": "911 Operator",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",

@@ -3,74 +3,74 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 356,
-      "fail": 379,
-      "error": 311,
-      "total": 1046,
-      "pass_rate_pct": 34.03,
-      "artifacts_total": 356,
-      "prompt_tokens": 6352912,
-      "completion_tokens": 5847691,
-      "duration_seconds_sum": 86922.934,
-      "last_event_ts": 1798559463.4211354
+      "pass": 363,
+      "fail": 391,
+      "error": 319,
+      "total": 1073,
+      "pass_rate_pct": 33.83,
+      "artifacts_total": 363,
+      "prompt_tokens": 6464328,
+      "completion_tokens": 6021224,
+      "duration_seconds_sum": 90203.037,
+      "last_event_ts": 1798581023.715707
     },
     "fdroid_revival": {
       "pass": 10,
-      "fail": 44,
+      "fail": 46,
       "error": 33,
-      "total": 87,
-      "pass_rate_pct": 11.49,
+      "total": 89,
+      "pass_rate_pct": 11.24,
       "artifacts_total": 3,
-      "prompt_tokens": 1177471,
-      "completion_tokens": 556181,
-      "duration_seconds_sum": 22409.577,
-      "last_event_ts": 1798556814.4805784
+      "prompt_tokens": 1195040,
+      "completion_tokens": 558295,
+      "duration_seconds_sum": 22989.955,
+      "last_event_ts": 1798578486.388064
     },
     "gamedoctor_steam": {
-      "pass": 114,
+      "pass": 117,
       "fail": 8,
       "error": 26,
-      "total": 148,
-      "pass_rate_pct": 77.03,
-      "artifacts_total": 114,
-      "prompt_tokens": 403256,
-      "completion_tokens": 118396,
-      "duration_seconds_sum": 6155.948,
-      "last_event_ts": 1798553880.8462162
+      "total": 151,
+      "pass_rate_pct": 77.48,
+      "artifacts_total": 117,
+      "prompt_tokens": 404839,
+      "completion_tokens": 121053,
+      "duration_seconds_sum": 6181.516,
+      "last_event_ts": 1798575510.682639
     }
   },
   "swarm_metrics": {
     "saveforge": {
       "solo": {
-        "pass": 130,
-        "fail": 89,
-        "error": 171,
-        "total": 390,
-        "pass_rate_pct": 33.33
+        "pass": 134,
+        "fail": 90,
+        "error": 179,
+        "total": 403,
+        "pass_rate_pct": 33.25
       },
       "swarm": {
-        "pass": 157,
-        "fail": 231,
+        "pass": 160,
+        "fail": 242,
         "error": 0,
-        "total": 388,
-        "pass_rate_pct": 40.46
+        "total": 402,
+        "pass_rate_pct": 39.8
       },
-      "total_agents_sum": 1164,
-      "active_posters_sum": 560,
-      "board_posts_total": 799,
-      "oracle_posts_total": 734,
-      "probe_posts_total": 433,
+      "total_agents_sum": 1206,
+      "active_posters_sum": 567,
+      "board_posts_total": 806,
+      "oracle_posts_total": 751,
+      "probe_posts_total": 438,
       "cross_interactions_total": 157,
       "qualified_traces_total": 7,
-      "silent_agent_pct": 51.89
+      "silent_agent_pct": 52.99
     },
     "gamedoctor_steam": {
       "solo": {
-        "pass": 60,
+        "pass": 63,
         "fail": 10,
         "error": 0,
-        "total": 70,
-        "pass_rate_pct": 85.71
+        "total": 73,
+        "pass_rate_pct": 86.3
       },
       "swarm": {
         "pass": 16,
@@ -115,52 +115,52 @@
     "fdroid_revival": {
       "solo": {
         "pass": 0,
-        "fail": 35,
+        "fail": 37,
         "error": 18,
-        "total": 53,
+        "total": 55,
         "pass_rate_pct": 0.0
       },
       "swarm": {
         "pass": 1,
-        "fail": 51,
+        "fail": 53,
         "error": 0,
-        "total": 52,
-        "pass_rate_pct": 1.92
+        "total": 54,
+        "pass_rate_pct": 1.85
       },
-      "total_agents_sum": 156,
-      "active_posters_sum": 93,
-      "board_posts_total": 171,
-      "oracle_posts_total": 180,
+      "total_agents_sum": 162,
+      "active_posters_sum": 94,
+      "board_posts_total": 173,
+      "oracle_posts_total": 182,
       "probe_posts_total": 0,
       "cross_interactions_total": 66,
       "qualified_traces_total": 0,
-      "silent_agent_pct": 40.38
+      "silent_agent_pct": 41.98
     }
   },
   "savebench_leaderboard": [
     {
       "track": "saveforge",
       "model": "swarm:poolside/laguna-xs-2.1",
-      "pass": 66,
+      "pass": 67,
       "fail": 0,
       "error": 0,
-      "total": 66,
+      "total": 67,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 94.47,
-      "prompt_tokens": 425189,
-      "completion_tokens": 603958
+      "avg_duration_s": 94.09,
+      "prompt_tokens": 438955,
+      "completion_tokens": 619642
     },
     {
       "track": "saveforge",
       "model": "swarm:agnes-2.5-flash",
-      "pass": 52,
+      "pass": 54,
       "fail": 0,
       "error": 0,
-      "total": 52,
+      "total": 54,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 60.99,
-      "prompt_tokens": 1038772,
-      "completion_tokens": 1222883
+      "avg_duration_s": 64.33,
+      "prompt_tokens": 1041798,
+      "completion_tokens": 1235404
     },
     {
       "track": "saveforge",
@@ -177,26 +177,38 @@
     {
       "track": "saveforge",
       "model": "auto:low",
-      "pass": 42,
-      "fail": 41,
+      "pass": 43,
+      "fail": 42,
       "error": 37,
-      "total": 120,
-      "pass_rate_pct": 35.0,
-      "avg_duration_s": 70.39,
-      "prompt_tokens": 906473,
-      "completion_tokens": 576327
+      "total": 122,
+      "pass_rate_pct": 35.25,
+      "avg_duration_s": 70.25,
+      "prompt_tokens": 919682,
+      "completion_tokens": 592050
     },
     {
       "track": "saveforge",
       "model": "qwen3.8-flash",
       "pass": 37,
       "fail": 34,
-      "error": 36,
-      "total": 107,
-      "pass_rate_pct": 34.58,
-      "avg_duration_s": 81.86,
-      "prompt_tokens": 529679,
-      "completion_tokens": 411478
+      "error": 43,
+      "total": 114,
+      "pass_rate_pct": 32.46,
+      "avg_duration_s": 85.5,
+      "prompt_tokens": 532431,
+      "completion_tokens": 425475
+    },
+    {
+      "track": "saveforge",
+      "model": "gemini-3.8-flash",
+      "pass": 35,
+      "fail": 13,
+      "error": 69,
+      "total": 117,
+      "pass_rate_pct": 29.91,
+      "avg_duration_s": 52.84,
+      "prompt_tokens": 411849,
+      "completion_tokens": 334327
     },
     {
       "track": "saveforge",
@@ -209,18 +221,6 @@
       "avg_duration_s": 100.09,
       "prompt_tokens": 668718,
       "completion_tokens": 483604
-    },
-    {
-      "track": "saveforge",
-      "model": "gemini-3.8-flash",
-      "pass": 32,
-      "fail": 13,
-      "error": 68,
-      "total": 113,
-      "pass_rate_pct": 28.32,
-      "avg_duration_s": 52.37,
-      "prompt_tokens": 367226,
-      "completion_tokens": 295121
     },
     {
       "track": "saveforge",
@@ -394,13 +394,13 @@
       "track": "saveforge",
       "model": "swarm:none",
       "pass": 0,
-      "fail": 231,
+      "fail": 242,
       "error": 0,
-      "total": 231,
+      "total": 242,
       "pass_rate_pct": 0.0,
-      "avg_duration_s": 135.91,
-      "prompt_tokens": 1508124,
-      "completion_tokens": 1553491
+      "avg_duration_s": 136.07,
+      "prompt_tokens": 1542164,
+      "completion_tokens": 1629893
     }
   ],
   "verified_games": [
@@ -1292,8 +1292,24 @@
       "notes": ""
     },
     {
+      "appid": "471810",
+      "name": "Death Squared",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "474960",
       "name": "Quantum Break",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "484900",
+      "name": "Aven Colony",
       "rating": "unknown",
       "confidence": "high",
       "recommended_wrapper": "",
@@ -1310,6 +1326,14 @@
     {
       "appid": "50130",
       "name": "Mafia II (Classic)",
+      "rating": "unknown",
+      "confidence": "high",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "503560",
+      "name": "911 Operator",
       "rating": "unknown",
       "confidence": "high",
       "recommended_wrapper": "",
@@ -1432,8 +1456,8 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 2061778,
-      "records": 356
+      "bytes": 2103627,
+      "records": 363
     },
     {
       "name": "swarm_traces_verified.jsonl",
@@ -1456,9 +1480,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 17205,
-      "records": 102
+      "bytes": 17679,
+      "records": 105
     }
   ],
-  "updated_at_utc": "2026-12-29T15:59:47+00:00"
+  "updated_at_utc": "2026-12-29T21:59:54+00:00"
 }
