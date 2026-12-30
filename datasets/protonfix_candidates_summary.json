@@ -864,6 +864,30 @@
     "notes": ""
   },
   {
+    "appid": "622890",
+    "name": "NecroWorm",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "631770",
+    "name": "Pixplode",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "635850",
+    "name": "Sentience: The Android's Tale",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "63610",
     "name": "Riven (1997)",
     "rating": "unknown",
