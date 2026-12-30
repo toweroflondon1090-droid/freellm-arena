@@ -816,6 +816,14 @@
     "notes": ""
   },
   {
+    "appid": "561770",
+    "name": "Just Ignore Them",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "569610",
     "name": "Distant Space",
     "rating": "unknown",
@@ -834,6 +842,22 @@
   {
     "appid": "57690",
     "name": "Tropico 4",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "579720",
+    "name": "Neverout",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "598810",
+    "name": "Carcassonne: The Official Board Game",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",

@@ -8,17 +8,17 @@ Sanitized public snapshot of verified open-source artifacts and benchmark datase
 - **SaveForge Verified Codecs & Kaitai Structs** (`saveforge/verified_games/`): **10** oracle-verified savegame formats (`schema.json`, `codec.py`, `format.ksy`).
 - **Win32 Wrapper Conformance Matrix** (`datasets/wrapper_conformance.jsonl`): **8** wrapper/API test suites (`stock_wine`, `cnc-ddraw`, `DXVK`, `DSOAL`).
 - **F-Droid Legacy App Revivals** (`fdroid_revivals/`): **3** build-verified JDK 17 / Android SDK 35 / Gradle 8 migration patches.
-- **GameDoctor Steam Candidates** (`datasets/protonfix_candidates_summary.json`): **111** statically analyzed classic Windows game candidates.
+- **GameDoctor Steam Candidates** (`datasets/protonfix_candidates_summary.json`): **114** statically analyzed classic Windows game candidates.
 - **Blackboard Swarm Traces** (`datasets/swarm_traces_verified.jsonl`): SmolSwarm-compatible turn-masked traces (`train_loss_mask=true` only on assistant turns) from verified peer collaborations.
 
 ## Datasets
 | File | Records | Size |
 |---|---:|---:|
-| `datasets/savebench_trajectories.jsonl` | 398 | 2300709 B |
+| `datasets/savebench_trajectories.jsonl` | 412 | 2376451 B |
 | `datasets/swarm_traces_verified.jsonl` | 10 | 239696 B |
 | `datasets/wrapper_conformance.jsonl` | 13 | 111970 B |
 | `datasets/fdroid_revival_trajectories.jsonl` | 3 | 14309 B |
-| `datasets/protonfix_candidates_summary.json` | 111 | 18689 B |
+| `datasets/protonfix_candidates_summary.json` | 114 | 19189 B |
 
 ## Privacy & Licensing
 - No host logs, credentials, SteamIDs, local paths, or LAN addresses are included in this repository (`nixos_audit` stays strictly private).
