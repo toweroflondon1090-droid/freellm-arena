@@ -728,6 +728,14 @@
     "notes": ""
   },
   {
+    "appid": "520720",
+    "name": "Dear Esther: Landmark Edition",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "526980",
     "name": "Handball 17",
     "rating": "unknown",
@@ -744,6 +752,14 @@
     "notes": ""
   },
   {
+    "appid": "544610",
+    "name": "Battlestar Galactica Deadlock",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "550390",
     "name": "Kingdom of Aurelia: Mystery of the Poisoned Dagger",
     "rating": "unknown",
@@ -754,6 +770,14 @@
   {
     "appid": "55110",
     "name": "Red Faction: Armageddon",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "551770",
+    "name": "ECHO",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
