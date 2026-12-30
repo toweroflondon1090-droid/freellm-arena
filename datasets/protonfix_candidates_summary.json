@@ -784,8 +784,32 @@
     "notes": ""
   },
   {
+    "appid": "552990",
+    "name": "World of Warships",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "554600",
+    "name": "Learn Japanese To Survive! Katakana War",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "556280",
     "name": "Neon Prism",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "558420",
+    "name": "Stories Untold",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
