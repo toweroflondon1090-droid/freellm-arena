@@ -304,6 +304,14 @@
     "notes": ""
   },
   {
+    "appid": "334940",
+    "name": "Yoku's Island Express",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "33520",
     "name": "Tropico",
     "rating": "unknown",
@@ -546,6 +554,14 @@
   {
     "appid": "40960",
     "name": "Stronghold 2",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "417290",
+    "name": "Ghost of a Tale",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
@@ -970,6 +986,14 @@
   {
     "appid": "740410",
     "name": "Puzzle Chambers",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "752500",
+    "name": "Ghoulboy",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
