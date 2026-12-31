@@ -1,0 +1,108 @@
+diff --git a/app/build.gradle b/app/build.gradle
+index 89154b0..92d7522 100644
+--- a/app/build.gradle
++++ b/app/build.gradle
+@@ -3,12 +3,13 @@ plugins {
+ }
+ 
+ android {
+-    compileSdk 32
++    namespace 'com.artivain.reseaudiscord'
++    compileSdk 35
+ 
+     defaultConfig {
+         applicationId "com.artivain.reseaudiscord"
+-        minSdk 19
+-        targetSdk 32
++        minSdk 21
++        targetSdk 35
+         versionCode 1
+         versionName "1.0"
+ 
+@@ -22,8 +23,8 @@ android {
+         }
+     }
+     compileOptions {
+-        sourceCompatibility JavaVersion.VERSION_1_8
+-        targetCompatibility JavaVersion.VERSION_1_8
++        sourceCompatibility JavaVersion.VERSION_17
++        targetCompatibility JavaVersion.VERSION_17
+     }
+     buildFeatures {
+         viewBinding true
+@@ -32,8 +33,8 @@ android {
+ 
+ dependencies {
+ 
+-    implementation 'androidx.appcompat:appcompat:1.4.2'
+-    implementation 'com.google.android.material:material:1.6.1'
++    implementation 'androidx.appcompat:appcompat:1.7.0'
++    implementation 'com.google.android.material:material:1.12.0'
+     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+     implementation 'androidx.navigation:navigation-fragment:2.5.1'
+     implementation 'androidx.navigation:navigation-ui:2.5.1'
+@@ -41,4 +42,4 @@ dependencies {
+     testImplementation 'junit:junit:4.13.2'
+     androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+     androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+-}
+\ No newline at end of file
++}
+diff --git a/app/src/main/AndroidManifest.xml b/app/src/main/AndroidManifest.xml
+index d2f3e01..49907dc 100644
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -1,10 +1,6 @@
+ <?xml version="1.0" encoding="utf-8"?>
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+-    xmlns:tools="http://schemas.android.com/tools"
+-    package="com.artivain.reseaudiscord"
+-    android:versionName="1.0.0"
+-    android:versionCode="1"
+-    >
++    xmlns:tools="http://schemas.android.com/tools">
+ 
+     <uses-permission android:name="android.permission.INTERNET" />
+ 
+@@ -29,4 +25,4 @@
+         </activity>
+     </application>
+ 
+-</manifest>
+\ No newline at end of file
++</manifest>
+diff --git a/build.gradle b/build.gradle
+index a550ce3..ef9ff43 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -1,9 +1,9 @@
+ // Top-level build file where you can add configuration options common to all sub-projects/modules.
+ plugins {
+-    id 'com.android.application' version '7.2.1' apply false
+-    id 'com.android.library' version '7.2.1' apply false
++    id 'com.android.application' version '8.4.2' apply false
++    id 'com.android.library' version '8.4.2' apply false
+ }
+ 
+ task clean(type: Delete) {
+-    delete rootProject.buildDir
+-}
+\ No newline at end of file
++    delete rootProject.layout.buildDirectory
++}
+diff --git a/gradle/wrapper/gradle-wrapper.properties b/gradle/wrapper/gradle-wrapper.properties
+index 7921271..48c0a02 100644
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -1,6 +1,5 @@
+-#Mon Jul 18 12:00:56 EDT 2022
+ distributionBase=GRADLE_USER_HOME
+-distributionUrl=https\://services.gradle.org/distributions/gradle-7.3.3-bin.zip
+ distributionPath=wrapper/dists
+-zipStorePath=wrapper/dists
++distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
+ zipStoreBase=GRADLE_USER_HOME
++zipStorePath=wrapper/dists
+diff --git a/gradlew b/gradlew
+old mode 100644
+new mode 100755

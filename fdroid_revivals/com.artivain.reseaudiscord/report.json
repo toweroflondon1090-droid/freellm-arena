@@ -1,0 +1,36 @@
+{
+  "app_id": "com.artivain.reseaudiscord",
+  "name": "R\u00e9seau Discord Artivain",
+  "repo": "https://github.com/GoudronViande24/reseau-discord-app",
+  "model": "swarm:gemini-3.8-flash",
+  "target_sdk": 35,
+  "apk_path": "./app/build/outputs/apk/debug/app-debug.apk",
+  "steps": [
+    {
+      "iter": 0,
+      "stage": "aapt2_sdk",
+      "error": "targetSdkVersion=32 < 34 (will fail or warn on Android 14/15; must target >= 34)"
+    },
+    {
+      "iter": 1,
+      "stage": "parse",
+      "error": "Edit extraction failed: Could not extract === FILE: path === blocks (or JSON {'files': {...}})"
+    },
+    {
+      "iter": "swarm",
+      "stage": "pass",
+      "target_sdk": 35,
+      "error": ""
+    }
+  ],
+  "swarm_stats": {
+    "total_agents": 3,
+    "active_posters": 3,
+    "silent_agents": 0,
+    "silent_agent_pct": 0.0,
+    "board_posts_total": 5,
+    "oracle_posts_total": 4,
+    "probe_posts_total": 0,
+    "cross_interactions": 1
+  }
+}

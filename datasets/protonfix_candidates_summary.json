@@ -952,6 +952,30 @@
     "notes": ""
   },
   {
+    "appid": "729720",
+    "name": "Zomborg",
+    "rating": "unknown",
+    "confidence": "low",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "740240",
+    "name": "Snake Eyes Dungeon",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "740410",
+    "name": "Puzzle Chambers",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "7600",
     "name": "Sid Meier's Railroads!",
     "rating": "unknown",
