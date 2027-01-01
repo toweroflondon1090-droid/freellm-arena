@@ -952,6 +952,30 @@
     "notes": ""
   },
   {
+    "appid": "609320",
+    "name": "FAR: Lone Sails",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "613100",
+    "name": "House Flipper",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "622440",
+    "name": "Pandemic: The Board Game",
+    "rating": "unknown",
+    "confidence": "low",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "622890",
     "name": "NecroWorm",
     "rating": "unknown",
