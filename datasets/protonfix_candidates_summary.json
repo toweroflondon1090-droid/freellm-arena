@@ -584,6 +584,14 @@
     "notes": ""
   },
   {
+    "appid": "427290",
+    "name": "Vampyr",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "42910",
     "name": "Magicka",
     "rating": "unknown",
@@ -604,6 +612,14 @@
     "name": "Space Pilgrim Episode II: Epsilon Indi",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "431960",
+    "name": "Wallpaper Engine",
+    "rating": "unknown",
+    "confidence": "medium",
     "recommended_wrapper": "",
     "notes": ""
   },
@@ -658,6 +674,14 @@
   {
     "appid": "448510",
     "name": "Overcooked",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "449960",
+    "name": "Book of Demons",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
