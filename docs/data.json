@@ -3,74 +3,74 @@
   "pages_url": "https://toweroflondon1090-droid.github.io/freellm-arena/",
   "tracks": {
     "saveforge": {
-      "pass": 509,
-      "fail": 436,
-      "error": 348,
-      "total": 1293,
-      "pass_rate_pct": 39.37,
-      "artifacts_total": 509,
-      "prompt_tokens": 10432898,
-      "completion_tokens": 9489876,
-      "duration_seconds_sum": 99588.418,
-      "last_event_ts": 1798775135.899278
+      "pass": 527,
+      "fail": 439,
+      "error": 351,
+      "total": 1317,
+      "pass_rate_pct": 40.02,
+      "artifacts_total": 527,
+      "prompt_tokens": 10606197,
+      "completion_tokens": 9739406,
+      "duration_seconds_sum": 101206.151,
+      "last_event_ts": 1798796756.0474567
     },
     "fdroid_revival": {
       "pass": 13,
-      "fail": 60,
+      "fail": 62,
       "error": 34,
-      "total": 107,
-      "pass_rate_pct": 12.15,
+      "total": 109,
+      "pass_rate_pct": 11.93,
       "artifacts_total": 4,
-      "prompt_tokens": 1980355,
-      "completion_tokens": 938790,
-      "duration_seconds_sum": 26795.295,
-      "last_event_ts": 1798772816.6954806
+      "prompt_tokens": 2039007,
+      "completion_tokens": 950359,
+      "duration_seconds_sum": 27189.584,
+      "last_event_ts": 1798794367.148093
     },
     "gamedoctor_steam": {
-      "pass": 147,
+      "pass": 150,
       "fail": 8,
       "error": 26,
-      "total": 181,
-      "pass_rate_pct": 81.22,
-      "artifacts_total": 147,
-      "prompt_tokens": 549136,
-      "completion_tokens": 145204,
-      "duration_seconds_sum": 6611.152,
-      "last_event_ts": 1798770023.1106846
+      "total": 184,
+      "pass_rate_pct": 81.52,
+      "artifacts_total": 150,
+      "prompt_tokens": 563200,
+      "completion_tokens": 145795,
+      "duration_seconds_sum": 6623.335,
+      "last_event_ts": 1798791655.2507975
     }
   },
   "swarm_metrics": {
     "saveforge": {
       "solo": {
-        "pass": 196,
-        "fail": 120,
-        "error": 208,
-        "total": 524,
-        "pass_rate_pct": 37.4
+        "pass": 203,
+        "fail": 123,
+        "error": 211,
+        "total": 537,
+        "pass_rate_pct": 37.8
       },
       "swarm": {
-        "pass": 244,
+        "pass": 255,
         "fail": 257,
         "error": 0,
-        "total": 501,
-        "pass_rate_pct": 48.7
+        "total": 512,
+        "pass_rate_pct": 49.8
       },
-      "total_agents_sum": 1503,
-      "active_posters_sum": 769,
-      "board_posts_total": 1054,
-      "oracle_posts_total": 1034,
-      "probe_posts_total": 534,
-      "cross_interactions_total": 193,
-      "qualified_traces_total": 14,
-      "silent_agent_pct": 48.84
+      "total_agents_sum": 1536,
+      "active_posters_sum": 797,
+      "board_posts_total": 1086,
+      "oracle_posts_total": 1053,
+      "probe_posts_total": 545,
+      "cross_interactions_total": 196,
+      "qualified_traces_total": 15,
+      "silent_agent_pct": 48.11
     },
     "gamedoctor_steam": {
       "solo": {
-        "pass": 88,
+        "pass": 91,
         "fail": 12,
         "error": 0,
-        "total": 100,
-        "pass_rate_pct": 88.0
+        "total": 103,
+        "pass_rate_pct": 88.35
       },
       "swarm": {
         "pass": 21,
@@ -115,26 +115,26 @@
     "fdroid_revival": {
       "solo": {
         "pass": 0,
-        "fail": 52,
+        "fail": 54,
         "error": 18,
-        "total": 70,
+        "total": 72,
         "pass_rate_pct": 0.0
       },
       "swarm": {
         "pass": 2,
-        "fail": 67,
+        "fail": 69,
         "error": 0,
-        "total": 69,
-        "pass_rate_pct": 2.9
+        "total": 71,
+        "pass_rate_pct": 2.82
       },
-      "total_agents_sum": 207,
-      "active_posters_sum": 136,
-      "board_posts_total": 253,
-      "oracle_posts_total": 264,
+      "total_agents_sum": 213,
+      "active_posters_sum": 141,
+      "board_posts_total": 263,
+      "oracle_posts_total": 274,
       "probe_posts_total": 0,
-      "cross_interactions_total": 97,
+      "cross_interactions_total": 102,
       "qualified_traces_total": 0,
-      "silent_agent_pct": 34.3
+      "silent_agent_pct": 33.8
     }
   },
   "savebench_leaderboard": [
@@ -177,14 +177,26 @@
     {
       "track": "saveforge",
       "model": "auto:low",
-      "pass": 57,
-      "fail": 49,
+      "pass": 59,
+      "fail": 50,
       "error": 37,
-      "total": 143,
-      "pass_rate_pct": 39.86,
-      "avg_duration_s": 63.35,
-      "prompt_tokens": 1166489,
-      "completion_tokens": 678966
+      "total": 146,
+      "pass_rate_pct": 40.41,
+      "avg_duration_s": 62.37,
+      "prompt_tokens": 1198447,
+      "completion_tokens": 688339
+    },
+    {
+      "track": "saveforge",
+      "model": "qwen3.8-flash",
+      "pass": 49,
+      "fail": 42,
+      "error": 44,
+      "total": 135,
+      "pass_rate_pct": 36.3,
+      "avg_duration_s": 84.98,
+      "prompt_tokens": 946218,
+      "completion_tokens": 705234
     },
     {
       "track": "saveforge",
@@ -203,24 +215,12 @@
       "model": "gemini-3.8-flash",
       "pass": 45,
       "fail": 16,
-      "error": 76,
-      "total": 137,
-      "pass_rate_pct": 32.85,
-      "avg_duration_s": 50.77,
+      "error": 79,
+      "total": 140,
+      "pass_rate_pct": 32.14,
+      "avg_duration_s": 50.97,
       "prompt_tokens": 543831,
       "completion_tokens": 467659
-    },
-    {
-      "track": "saveforge",
-      "model": "qwen3.8-flash",
-      "pass": 44,
-      "fail": 40,
-      "error": 44,
-      "total": 128,
-      "pass_rate_pct": 34.38,
-      "avg_duration_s": 83.96,
-      "prompt_tokens": 873385,
-      "completion_tokens": 625682
     },
     {
       "track": "saveforge",
@@ -233,6 +233,18 @@
       "avg_duration_s": 53.36,
       "prompt_tokens": 55837,
       "completion_tokens": 93939
+    },
+    {
+      "track": "saveforge",
+      "model": "swarm:nvidia/nemotron-3-ultra-550b-a55b",
+      "pass": 11,
+      "fail": 0,
+      "error": 0,
+      "total": 11,
+      "pass_rate_pct": 100.0,
+      "avg_duration_s": 70.99,
+      "prompt_tokens": 96426,
+      "completion_tokens": 204739
     },
     {
       "track": "saveforge",
@@ -273,26 +285,26 @@
     {
       "track": "saveforge",
       "model": "swarm:gemini-3.1-flash-lite",
-      "pass": 4,
+      "pass": 6,
       "fail": 0,
       "error": 0,
-      "total": 4,
+      "total": 6,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 40.54,
-      "prompt_tokens": 13184,
-      "completion_tokens": 11464
+      "avg_duration_s": 38.9,
+      "prompt_tokens": 21022,
+      "completion_tokens": 25093
     },
     {
       "track": "saveforge",
-      "model": "swarm:nvidia/nemotron-3-ultra-550b-a55b",
-      "pass": 3,
+      "model": "swarm:gemini-3.5-flash-lite",
+      "pass": 2,
       "fail": 0,
       "error": 0,
-      "total": 3,
+      "total": 2,
       "pass_rate_pct": 100.0,
-      "avg_duration_s": 65.41,
-      "prompt_tokens": 40806,
-      "completion_tokens": 62201
+      "avg_duration_s": 6.06,
+      "prompt_tokens": 9052,
+      "completion_tokens": 8498
     },
     {
       "track": "saveforge",
@@ -341,18 +353,6 @@
       "avg_duration_s": 44.67,
       "prompt_tokens": 21939,
       "completion_tokens": 29358
-    },
-    {
-      "track": "saveforge",
-      "model": "swarm:gemini-3.5-flash-lite",
-      "pass": 1,
-      "fail": 0,
-      "error": 0,
-      "total": 1,
-      "pass_rate_pct": 100.0,
-      "avg_duration_s": 3.26,
-      "prompt_tokens": 4002,
-      "completion_tokens": 4060
     },
     {
       "track": "saveforge",
@@ -1379,6 +1379,14 @@
       "notes": ""
     },
     {
+      "appid": "481870",
+      "name": "Mini Thief",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
       "appid": "484900",
       "name": "Aven Colony",
       "rating": "unknown",
@@ -1389,6 +1397,14 @@
     {
       "appid": "485450",
       "name": "Ninja Stealth",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "492180",
+      "name": "Haimrik",
       "rating": "unknown",
       "confidence": "medium",
       "recommended_wrapper": "",
@@ -1413,6 +1429,14 @@
     {
       "appid": "520720",
       "name": "Dear Esther: Landmark Edition",
+      "rating": "unknown",
+      "confidence": "medium",
+      "recommended_wrapper": "",
+      "notes": ""
+    },
+    {
+      "appid": "523650",
+      "name": "Lust for Darkness",
       "rating": "unknown",
       "confidence": "medium",
       "recommended_wrapper": "",
@@ -1703,14 +1727,14 @@
     {
       "name": "savebench_trajectories.jsonl",
       "path": "datasets/savebench_trajectories.jsonl",
-      "bytes": 2925560,
-      "records": 509
+      "bytes": 3034683,
+      "records": 527
     },
     {
       "name": "swarm_traces_verified.jsonl",
       "path": "datasets/swarm_traces_verified.jsonl",
-      "bytes": 324858,
-      "records": 14
+      "bytes": 358213,
+      "records": 15
     },
     {
       "name": "wrapper_conformance.jsonl",
@@ -1727,9 +1751,9 @@
     {
       "name": "protonfix_candidates_summary.json",
       "path": "datasets/protonfix_candidates_summary.json",
-      "bytes": 22095,
-      "records": 132
+      "bytes": 22573,
+      "records": 135
     }
   ],
-  "updated_at_utc": "2027-01-01T04:00:47+00:00"
+  "updated_at_utc": "2027-01-01T10:00:47+00:00"
 }

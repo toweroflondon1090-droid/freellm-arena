@@ -736,6 +736,14 @@
     "notes": ""
   },
   {
+    "appid": "481870",
+    "name": "Mini Thief",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "484900",
     "name": "Aven Colony",
     "rating": "unknown",
@@ -746,6 +754,14 @@
   {
     "appid": "485450",
     "name": "Ninja Stealth",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "492180",
+    "name": "Haimrik",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
@@ -770,6 +786,14 @@
   {
     "appid": "520720",
     "name": "Dear Esther: Landmark Edition",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "523650",
+    "name": "Lust for Darkness",
     "rating": "unknown",
     "confidence": "medium",
     "recommended_wrapper": "",
