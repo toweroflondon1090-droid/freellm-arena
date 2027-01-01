@@ -816,6 +816,30 @@
     "notes": ""
   },
   {
+    "appid": "530320",
+    "name": "Wandersong",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "530930",
+    "name": "Soulblight",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "537520",
+    "name": "SYMMETRY",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "544610",
     "name": "Battlestar Galactica Deadlock",
     "rating": "unknown",
