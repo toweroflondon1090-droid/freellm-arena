@@ -1040,6 +1040,14 @@
     "notes": ""
   },
   {
+    "appid": "666570",
+    "name": "Infectonator 3: Apocalypse",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "674940",
     "name": "Stick Fight: The Game",
     "rating": "unknown",
@@ -1052,6 +1060,22 @@
     "name": "MudRunner",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "679750",
+    "name": "Catch & Release",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "712180",
+    "name": "Mugsters",
+    "rating": "unknown",
+    "confidence": "low",
     "recommended_wrapper": "",
     "notes": ""
   },
