@@ -1080,6 +1080,14 @@
     "notes": ""
   },
   {
+    "appid": "718560",
+    "name": "Scythe: Digital Edition",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "723100",
     "name": "Orbital Racer",
     "rating": "unknown",
@@ -1106,6 +1114,22 @@
   {
     "appid": "740410",
     "name": "Puzzle Chambers",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "747470",
+    "name": "Doughlings: Arcade",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "747620",
+    "name": "Joggernauts",
     "rating": "unknown",
     "confidence": "high",
     "recommended_wrapper": "",
