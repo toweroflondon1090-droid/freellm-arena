@@ -1136,10 +1136,34 @@
     "notes": ""
   },
   {
+    "appid": "748300",
+    "name": "Treasure Hunter Simulator",
+    "rating": "unknown",
+    "confidence": "medium",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
     "appid": "752500",
     "name": "Ghoulboy",
     "rating": "unknown",
     "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "757910",
+    "name": "Away",
+    "rating": "unknown",
+    "confidence": "high",
+    "recommended_wrapper": "",
+    "notes": ""
+  },
+  {
+    "appid": "759440",
+    "name": "Learn Japanese To Survive! Kanji Combat",
+    "rating": "unknown",
+    "confidence": "medium",
     "recommended_wrapper": "",
     "notes": ""
   },
